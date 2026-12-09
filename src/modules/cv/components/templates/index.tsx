@@ -58,6 +58,11 @@ const TEMPLATE_MAP: Record<string, TemplateConfig> = {
     category: "creative",
     accentColor: "var(--color-feedback-warning)",
   },
+  lebenslauf: {
+    layout: "single",
+    category: "professional",
+    accentColor: "var(--color-content-primary)",
+  },
 };
 
 /** Whether the editor renders this template inline (edit) or read-only. */

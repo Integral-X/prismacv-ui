@@ -28,7 +28,8 @@ import { cn } from "@/lib/utils";
 type CoverLetterTemplateId =
   | "classic_professional"
   | "impact_story"
-  | "concise_modern";
+  | "concise_modern"
+  | "german_anschreiben";
 
 const COVER_LETTER_TEMPLATES: Array<{
   id: CoverLetterTemplateId;
@@ -49,6 +50,12 @@ const COVER_LETTER_TEMPLATES: Array<{
     id: "concise_modern",
     title: "Concise Modern",
     description: "Short, direct paragraphs focused on fit and value.",
+  },
+  {
+    id: "german_anschreiben",
+    title: "German Anschreiben (DIN 5008)",
+    description:
+      "DIN 5008 structure with subject line, start date, and salary expectation.",
   },
 ];
 

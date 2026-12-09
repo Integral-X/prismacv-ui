@@ -77,4 +77,12 @@ export const templates: Template[] = [
     layout: "single",
     category: "creative",
   },
+  {
+    id: "lebenslauf",
+    name: "German Lebenslauf",
+    image: "/images/onboarding/resume_thumb_1.svg",
+    hasHeadshot: true,
+    layout: "single",
+    category: "professional",
+  },
 ];
