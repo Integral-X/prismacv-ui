@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="420" height="594" fill="none">
+  <rect width="210" height="297" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="209" height="296" stroke="#E3DFD7"/>
+  
+    <rect x="0" y="0" width="210" height="52" fill="#BE3A0E"/>
+    <circle cx="30" cy="26" r="13" fill="#FFFFFF" fill-opacity="0.22"/>
+    <text x="52" y="24" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#FFFFFF">Mia Schneider</text>
+    <text x="52" y="34" font-family="system-ui,sans-serif" font-size="5.5" letter-spacing="1" fill="#FBEFE9">STAFF PRODUCT DESIGNER · COLOGNE</text>
+    <text x="16" y="70" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#BE3A0E">SELECTED WORK</text>
+    <rect x="16" y="76" width="112" height="3.8" rx="1" fill="#14120F"/>
+    <rect x="16" y="84" width="112" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="16" y="89.5" width="102" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="16" y="95" width="94" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="16" y="110" width="104" height="3.8" rx="1" fill="#14120F"/>
+    <rect x="16" y="118" width="110" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="16" y="123.5" width="98" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="16" y="129" width="86" height="2.6" rx="1" fill="#D6D0C5"/>
+    <text x="16" y="148" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#BE3A0E">CASE STUDIES</text>
+    <rect x="16" y="154" width="112" height="24" rx="3" fill="#FBEFE9"/>
+    <rect x="22" y="161" width="88" height="2.4" rx="1" fill="#982D08"/>
+  <rect x="22" y="167" width="72" height="2.4" rx="1" fill="#982D08"/>
+    <rect x="16" y="184" width="112" height="24" rx="3" fill="#F4F1EB"/>
+    <rect x="22" y="191" width="84" height="2.4" rx="1" fill="#4B463E"/>
+  <rect x="22" y="197" width="68" height="2.4" rx="1" fill="#4B463E"/>
+    <text x="142" y="70" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#14120F">TOOLKIT</text>
+    <rect x="142" y="76" width="24" height="7.5" rx="2" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.6"/>
+  <rect x="170" y="76" width="24" height="7.5" rx="2" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.6"/>
+    <rect x="142" y="87" width="28" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="174" y="87" width="20" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+    <text x="142" y="112" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#14120F">EDUCATION</text>
+    <rect x="142" y="118" width="52" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="142" y="123.5" width="42" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="142" y="129" width="46" height="2.6" rx="1" fill="#D6D0C5"/>
+    <text x="142" y="150" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#14120F">LANGUAGES</text>
+    <rect x="142" y="156" width="48" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="142" y="161.5" width="40" height="2.6" rx="1" fill="#D6D0C5"/>
+  
+</svg>

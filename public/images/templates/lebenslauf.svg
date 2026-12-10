@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="420" height="594" fill="none">
+  <rect width="210" height="297" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="209" height="296" stroke="#E3DFD7"/>
+  
+    <text x="16" y="20" font-family="system-ui,sans-serif" font-size="5" font-weight="700" letter-spacing="1.8" fill="#6E675C">LEBENSLAUF</text>
+    <text x="16" y="33" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#0F2942">Lukas Weber</text>
+    <rect x="16" y="38" width="96" height="2.2" rx="1" fill="#8E877B"/>
+  <rect x="16" y="43" width="72" height="2.2" rx="1" fill="#8E877B"/>
+    <rect x="160" y="15" width="34" height="40" rx="2" fill="#F4F1EB" stroke="#CBD5E1"/>
+    <circle cx="177" cy="30" r="7" fill="#CBD5E1"/>
+    <path d="M166 52 C166 43, 188 43, 188 52" fill="#CBD5E1"/>
+    <rect x="16" y="61" width="178" height="1.5" fill="#0F2942"/>
+    <text x="16" y="74" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" letter-spacing="0.8" fill="#0F2942">BERUFSERFAHRUNG</text>
+    <rect x="16" y="77" width="178" height="0.6" fill="#CBD5E1"/>
+    <text x="16" y="88" font-family="monospace" font-size="4.8" fill="#475569">03/2022 – heute</text>
+    <rect x="64" y="83" width="68" height="3.6" rx="1" fill="#14120F"/>
+    <rect x="64" y="90" width="118" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="64" y="95.5" width="110" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="64" y="101" width="88" height="2.6" rx="1" fill="#D6D0C5"/>
+    <text x="16" y="118" font-family="monospace" font-size="4.8" fill="#475569">06/2019 – 02/2022</text>
+    <rect x="64" y="113" width="62" height="3.6" rx="1" fill="#14120F"/>
+    <rect x="64" y="120" width="114" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="64" y="125.5" width="98" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="64" y="131" width="76" height="2.6" rx="1" fill="#D6D0C5"/>
+    <text x="16" y="150" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" letter-spacing="0.8" fill="#0F2942">AUSBILDUNG</text>
+    <rect x="16" y="153" width="178" height="0.6" fill="#CBD5E1"/>
+    <text x="16" y="164" font-family="monospace" font-size="4.8" fill="#475569">10/2014 – 05/2019</text>
+    <rect x="64" y="159" width="84" height="3.6" rx="1" fill="#14120F"/>
+    <rect x="64" y="166" width="95" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="64" y="171.5" width="70" height="2.6" rx="1" fill="#D6D0C5"/>
+    <text x="16" y="192" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" letter-spacing="0.8" fill="#0F2942">KENNTNISSE &amp; SPRACHEN</text>
+    <rect x="16" y="195" width="178" height="0.6" fill="#CBD5E1"/>
+    <rect x="16" y="202" width="30" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="50" y="202" width="26" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="80" y="202" width="36" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="120" y="202" width="28" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="152" y="202" width="32" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+    <rect x="16" y="214" width="34" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="54" y="214" width="30" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="88" y="214" width="26" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="118" y="214" width="38" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+    <rect x="16" y="268" width="178" height="0.6" fill="#CBD5E1"/>
+    <text x="16" y="278" font-family="system-ui,sans-serif" font-size="4.8" fill="#64748B">Berlin, 10.12.2026</text>
+    <text x="158" y="278" font-family="Georgia,serif" font-size="5.5" font-style="italic" fill="#0F2942">Lukas Weber</text>
+  
+</svg>

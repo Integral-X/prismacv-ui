@@ -3,6 +3,7 @@ import { ClassicTemplate } from "./classic-template";
 import { TwoColumnDisplay } from "./two-column-display";
 import { CreativeTemplate } from "./creative-template";
 import { LebenslaufTemplate } from "./lebenslauf-template";
+import { EditorialTemplate } from "./editorial-template";
 
 type TemplateLayout = "single" | "two-column";
 type TemplateCategory = "professional" | "modern" | "creative";
@@ -14,6 +15,69 @@ interface TemplateConfig {
 }
 
 const TEMPLATE_MAP: Record<string, TemplateConfig> = {
+  // 12 Curated Germany & EU Templates
+  lebenslauf: {
+    layout: "single",
+    category: "professional",
+    accentColor: "var(--color-content-primary)",
+  },
+  "berlin-tech": {
+    layout: "single",
+    category: "modern",
+    accentColor: "var(--color-primary)",
+  },
+  "frankfurt-executive": {
+    layout: "single",
+    category: "professional",
+    accentColor: "var(--color-content-primary)",
+  },
+  "munich-mittelstand": {
+    layout: "two-column",
+    category: "professional",
+    accentColor: "var(--color-feedback-info)",
+  },
+  "hamburg-minimal": {
+    layout: "single",
+    category: "modern",
+    accentColor: "var(--color-content-secondary)",
+  },
+  "blue-card-compact": {
+    layout: "two-column",
+    category: "modern",
+    accentColor: "var(--color-primary)",
+  },
+  "heidelberg-academic": {
+    layout: "single",
+    category: "professional",
+    accentColor: "var(--color-content-primary)",
+  },
+  "cologne-studio": {
+    layout: "two-column",
+    category: "creative",
+    accentColor: "var(--color-primary)",
+  },
+  "stuttgart-precision": {
+    layout: "single",
+    category: "professional",
+    accentColor: "var(--color-feedback-info)",
+  },
+  "zurich-classic": {
+    layout: "single",
+    category: "professional",
+    accentColor: "var(--color-content-primary)",
+  },
+  "amsterdam-product": {
+    layout: "two-column",
+    category: "modern",
+    accentColor: "var(--color-feedback-info)",
+  },
+  "vienna-editorial": {
+    layout: "single",
+    category: "creative",
+    accentColor: "var(--color-primary)",
+  },
+
+  // Backward-compatible legacy template aliases
   classic: {
     layout: "single",
     category: "professional",
@@ -59,11 +123,6 @@ const TEMPLATE_MAP: Record<string, TemplateConfig> = {
     category: "creative",
     accentColor: "var(--color-feedback-warning)",
   },
-  lebenslauf: {
-    layout: "single",
-    category: "professional",
-    accentColor: "var(--color-content-primary)",
-  },
 };
 
 /** Whether the editor renders this template inline (edit) or read-only. */
@@ -75,7 +134,7 @@ export interface TemplateProps {
 }
 
 export function resolveTemplate(templateId: string | null | undefined) {
-  const config = TEMPLATE_MAP[templateId ?? ""] ?? TEMPLATE_MAP["classic"];
+  const config = TEMPLATE_MAP[templateId ?? ""] ?? TEMPLATE_MAP["lebenslauf"];
   return config;
 }
 
@@ -105,8 +164,42 @@ export function TemplateRenderer({
 }) {
   const config = resolveTemplate(templateId);
 
-  if (templateId === "lebenslauf") {
+  if (templateId === "lebenslauf" || templateId === "stuttgart-precision") {
     return <LebenslaufTemplate cv={cv} accentColor={config.accentColor} />;
+  }
+
+  if (templateId === "berlin-tech") {
+    return (
+      <EditorialTemplate
+        cv={cv}
+        accentColor={config.accentColor}
+        variant="tech"
+      />
+    );
+  }
+
+  if (
+    templateId === "frankfurt-executive" ||
+    templateId === "heidelberg-academic" ||
+    templateId === "zurich-classic"
+  ) {
+    return (
+      <EditorialTemplate
+        cv={cv}
+        accentColor={config.accentColor}
+        variant="executive"
+      />
+    );
+  }
+
+  if (templateId === "vienna-editorial") {
+    return (
+      <EditorialTemplate
+        cv={cv}
+        accentColor={config.accentColor}
+        variant="editorial"
+      />
+    );
   }
 
   if (config.category === "creative") {

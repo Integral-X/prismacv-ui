@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="420" height="594" fill="none">
+  <rect width="210" height="297" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="209" height="296" stroke="#E3DFD7"/>
+  
+    <circle cx="105" cy="24" r="11" fill="#EAE6DD"/>
+    <text x="105" y="46" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" font-weight="700" fill="#14120F">Klara Novak</text>
+    <text x="105" y="54" text-anchor="middle" font-family="system-ui,sans-serif" font-size="5" fill="#6E675C">Senior Financial Analyst · Munich / Zurich</text>
+    <rect x="20" y="61" width="170" height="0.8" fill="#14120F"/>
+    <text x="20" y="74" font-family="Georgia,serif" font-size="6" font-weight="700" letter-spacing="0.6" fill="#14120F">PROFESSIONAL EXPERIENCE</text>
+    <rect x="20" y="81" width="80" height="3.5" rx="1" fill="#14120F"/>
+    <rect x="20" y="88" width="168" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="93.5" width="156" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="99" width="140" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="20" y="114" width="76" height="3.5" rx="1" fill="#14120F"/>
+    <rect x="20" y="121" width="164" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="126.5" width="148" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="132" width="124" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="20" y="148" width="170" height="0.6" fill="#E3DFD7"/>
+    <text x="20" y="161" font-family="Georgia,serif" font-size="6" font-weight="700" letter-spacing="0.6" fill="#14120F">EDUCATION</text>
+    <rect x="20" y="168" width="96" height="3.5" rx="1" fill="#14120F"/>
+    <rect x="20" y="175" width="136" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="180.5" width="112" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="20" y="196" width="170" height="0.6" fill="#E3DFD7"/>
+    <text x="20" y="209" font-family="Georgia,serif" font-size="6" font-weight="700" letter-spacing="0.6" fill="#14120F">LANGUAGES &amp; SKILLS</text>
+    <rect x="20" y="217" width="156" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="222.5" width="134" height="2.6" rx="1" fill="#D6D0C5"/>
+  
+</svg>

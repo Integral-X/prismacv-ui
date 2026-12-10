@@ -14,11 +14,12 @@ import {
 import { cn } from "@/lib/utils";
 
 const templateImages = [
-  "/images/landing-page/cv_1.svg",
-  "/images/landing-page/cv_2.svg",
-  "/images/landing-page/cv_3.svg",
-  "/images/landing-page/cv_1.svg",
-  "/images/landing-page/cv_2.svg",
+  "/images/templates/lebenslauf.svg",
+  "/images/templates/berlin-tech.svg",
+  "/images/templates/munich-mittelstand.svg",
+  "/images/templates/frankfurt-executive.svg",
+  "/images/templates/blue-card-compact.svg",
+  "/images/templates/vienna-editorial.svg",
 ];
 
 export const TemplatePicker = () => {

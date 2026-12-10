@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="420" height="594" fill="none">
+  <rect width="210" height="297" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="209" height="296" stroke="#E3DFD7"/>
+  
+    <text x="20" y="30" font-family="system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="-0.4" fill="#14120F">Hannah Lindner</text>
+    <text x="20" y="39" font-family="system-ui,sans-serif" font-size="5.5" fill="#6E675C">Product Manager · Hamburg, Germany</text>
+    <rect x="20" y="48" width="170" height="0.6" fill="#E3DFD7"/>
+    <rect x="20" y="56" width="166" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="62" width="152" height="2.6" rx="1" fill="#D6D0C5"/>
+    <text x="20" y="84" font-family="system-ui,sans-serif" font-size="5" font-weight="600" letter-spacing="1.6" fill="#6E675C">EXPERIENCE</text>
+    <rect x="20" y="92" width="74" height="3.6" rx="1" fill="#14120F"/>
+    <rect x="20" y="100" width="166" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="106" width="156" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="112" width="128" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="20" y="130" width="68" height="3.6" rx="1" fill="#14120F"/>
+    <rect x="20" y="138" width="164" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="144" width="146" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="150" width="118" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="20" y="168" width="170" height="0.6" fill="#E3DFD7"/>
+    <text x="20" y="182" font-family="system-ui,sans-serif" font-size="5" font-weight="600" letter-spacing="1.6" fill="#6E675C">EDUCATION</text>
+    <rect x="20" y="190" width="86" height="3.6" rx="1" fill="#14120F"/>
+    <rect x="20" y="198" width="130" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="20" y="216" width="170" height="0.6" fill="#E3DFD7"/>
+    <text x="20" y="230" font-family="system-ui,sans-serif" font-size="5" font-weight="600" letter-spacing="1.6" fill="#6E675C">SKILLS</text>
+    <rect x="20" y="238" width="158" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="20" y="244" width="124" height="2.6" rx="1" fill="#D6D0C5"/>
+  
+</svg>

@@ -21,7 +21,7 @@ const pricingTiers: PricingTier[] = [
     monthlyPrice: 0,
     yearlyPrice: 0,
     features: [
-      "German Lebenslauf & all 10 CV templates",
+      "German Lebenslauf & all 12 CV templates",
       "A4 PDF export & shareable recruiter link",
       "Job application tracker (Saved → Offer)",
       "Germany Tech & Relocation interview bank",

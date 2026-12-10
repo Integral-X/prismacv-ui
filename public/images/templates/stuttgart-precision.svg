@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="420" height="594" fill="none">
+  <rect width="210" height="297" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="209" height="296" stroke="#E3DFD7"/>
+  
+    <rect x="0" y="0" width="210" height="46" fill="#F4F1EB"/>
+    <text x="16" y="21" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#0F2942">Felix Bauer</text>
+    <text x="16" y="30" font-family="system-ui,sans-serif" font-size="5.2" fill="#4B463E">DEVOPS &amp; PLATFORM LEAD · STUTTGART</text>
+    <rect x="16" y="36" width="110" height="2" rx="1" fill="#8E877B"/>
+    <rect x="164" y="9" width="28" height="28" rx="14" fill="#CBD5E1"/>
+    <rect x="16" y="56" width="178" height="10" rx="1.5" fill="#0F2942"/>
+    <text x="21" y="63" font-family="system-ui,sans-serif" font-size="5" font-weight="700" letter-spacing="1" fill="#FFFFFF">BERUFSERFAHRUNG</text>
+    <text x="16" y="77" font-family="monospace" font-size="4.8" fill="#475569">01/2021 – heute</text>
+    <rect x="64" y="72" width="76" height="3.6" rx="1" fill="#14120F"/>
+    <rect x="64" y="79" width="120" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="64" y="84.5" width="108" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="64" y="90" width="92" height="2.6" rx="1" fill="#D6D0C5"/>
+    <text x="16" y="108" font-family="monospace" font-size="4.8" fill="#475569">04/2018 – 12/2020</text>
+    <rect x="64" y="103" width="68" height="3.6" rx="1" fill="#14120F"/>
+    <rect x="64" y="110" width="116" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="64" y="115.5" width="100" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="16" y="132" width="178" height="10" rx="1.5" fill="#0F2942"/>
+    <text x="21" y="139" font-family="system-ui,sans-serif" font-size="5" font-weight="700" letter-spacing="1" fill="#FFFFFF">AUSBILDUNG &amp; ZERTIFIKATE</text>
+    <text x="16" y="154" font-family="monospace" font-size="4.8" fill="#475569">10/2013 – 03/2018</text>
+    <rect x="64" y="149" width="88" height="3.6" rx="1" fill="#14120F"/>
+    <rect x="64" y="156" width="104" height="2.6" rx="1" fill="#D6D0C5"/>
+  <rect x="64" y="161.5" width="82" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="16" y="180" width="178" height="10" rx="1.5" fill="#0F2942"/>
+    <text x="21" y="187" font-family="system-ui,sans-serif" font-size="5" font-weight="700" letter-spacing="1" fill="#FFFFFF">KENNTNISSE</text>
+    <rect x="16" y="198" width="30" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="50" y="198" width="32" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="86" y="198" width="28" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="118" y="198" width="36" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  <rect x="158" y="198" width="30" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
+  
+</svg>
