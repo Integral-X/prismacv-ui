@@ -2,37 +2,58 @@
   <rect width="210" height="297" fill="#FFFFFF"/>
   <rect x="0.5" y="0.5" width="209" height="296" stroke="#E3DFD7"/>
   
-    <rect x="0" y="0" width="210" height="52" fill="#BE3A0E"/>
-    <circle cx="30" cy="26" r="13" fill="#FFFFFF" fill-opacity="0.22"/>
-    <text x="52" y="24" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#FFFFFF">Mia Schneider</text>
-    <text x="52" y="34" font-family="system-ui,sans-serif" font-size="5.5" letter-spacing="1" fill="#FBEFE9">STAFF PRODUCT DESIGNER · COLOGNE</text>
-    <text x="16" y="70" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#BE3A0E">SELECTED WORK</text>
-    <rect x="16" y="76" width="112" height="3.8" rx="1" fill="#14120F"/>
-    <rect x="16" y="84" width="112" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="89.5" width="102" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="95" width="94" height="2.6" rx="1" fill="#D6D0C5"/>
-    <rect x="16" y="110" width="104" height="3.8" rx="1" fill="#14120F"/>
-    <rect x="16" y="118" width="110" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="123.5" width="98" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="129" width="86" height="2.6" rx="1" fill="#D6D0C5"/>
-    <text x="16" y="148" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#BE3A0E">CASE STUDIES</text>
-    <rect x="16" y="154" width="112" height="24" rx="3" fill="#FBEFE9"/>
-    <rect x="22" y="161" width="88" height="2.4" rx="1" fill="#982D08"/>
-  <rect x="22" y="167" width="72" height="2.4" rx="1" fill="#982D08"/>
-    <rect x="16" y="184" width="112" height="24" rx="3" fill="#F4F1EB"/>
-    <rect x="22" y="191" width="84" height="2.4" rx="1" fill="#4B463E"/>
-  <rect x="22" y="197" width="68" height="2.4" rx="1" fill="#4B463E"/>
-    <text x="142" y="70" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#14120F">TOOLKIT</text>
-    <rect x="142" y="76" width="24" height="7.5" rx="2" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.6"/>
-  <rect x="170" y="76" width="24" height="7.5" rx="2" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.6"/>
-    <rect x="142" y="87" width="28" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
-  <rect x="174" y="87" width="20" height="7.5" rx="2" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.6"/>
-    <text x="142" y="112" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#14120F">EDUCATION</text>
-    <rect x="142" y="118" width="52" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="142" y="123.5" width="42" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="142" y="129" width="46" height="2.6" rx="1" fill="#D6D0C5"/>
-    <text x="142" y="150" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#14120F">LANGUAGES</text>
-    <rect x="142" y="156" width="48" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="142" y="161.5" width="40" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="0" y="0" width="210" height="48" fill="#BE3A0E"/>
+    
+  <circle cx="28" cy="24" r="13" fill="#982D08"/>
+  <circle cx="28" cy="21.66" r="4.16" fill="#FBEFE9"/>
+  <path d="M20.46 33.36 C20.46 27.38, 35.54 27.38, 35.54 33.36" fill="#FBEFE9"/>
+    <text x="48" y="22" text-anchor="start" font-family="Georgia,serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Mia Schneider</text>
+    <text x="48" y="29.5" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="4.2" font-weight="600" letter-spacing="0.9" fill="#FBEFE9">STAFF PRODUCT DESIGNER · DESIGN SYSTEMS · COLOGNE</text>
+    <text x="48" y="37" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.8" font-weight="400" fill="#FBEFE9">mia@schneider.design  ·  schneider.design  ·  +49 175 662 0911</text>
+
+    <text x="15" y="62" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="5" font-weight="700" letter-spacing="0.8" fill="#BE3A0E">EXPERIENCE</text>
+    <text x="15" y="70" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="4.7" font-weight="700" fill="#14120F">Staff Product Designer — Personio</text>
+    <text x="15" y="75.5" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.8" font-weight="400" fill="#6E675C">Munich / Cologne Remote · 2022 – Present</text>
+    <text x="15" y="82" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="400" fill="#475569">• Led multi-brand Figma design system used by 32 designers.</text>
+  <text x="15" y="87.3" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="400" fill="#475569">• Redesigned payroll onboarding, cutting setup time by 41%.</text>
+  <text x="15" y="92.6" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="400" fill="#475569">• Partnered with engineering on WCAG 2.1 AA accessibility.</text>
+
+    <text x="15" y="105" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="4.7" font-weight="700" fill="#14120F">Senior UX Designer — DeepL</text>
+    <text x="15" y="110.5" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.8" font-weight="400" fill="#6E675C">Cologne, Germany · 2019 – 2022</text>
+    <text x="15" y="117" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="400" fill="#475569">• Designed DeepL Write editor and team glossary workflows.</text>
+  <text x="15" y="122.3" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="400" fill="#475569">• Conducted 60+ moderated usability sessions in DE &amp; EN.</text>
+
+    <text x="15" y="137" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="5" font-weight="700" letter-spacing="0.8" fill="#BE3A0E">SELECTED CASE STUDIES</text>
+    <rect x="15" y="142" width="114" height="23" rx="2.5" fill="#FBEFE9"/>
+    <text x="20" y="150" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="4.2" font-weight="700" fill="#982D08">Personio Design Token Architecture</text>
+    <text x="20" y="156" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="400" fill="#4B463E">Unified 140+ semantic CSS &amp; Figma tokens across web &amp; iOS.</text>
+    <text x="20" y="161" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="400" fill="#4B463E">Reduced UI handoff QA bugs by 58% across 6 quarters.</text>
+
+    <rect x="15" y="170" width="114" height="23" rx="2.5" fill="#F4F1EB"/>
+    <text x="20" y="178" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="4.2" font-weight="700" fill="#14120F">DeepL Team Glossary Experience</text>
+    <text x="20" y="184" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="400" fill="#4B463E">Self-serve terminology manager for enterprise translators.</text>
+    <text x="20" y="189" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="400" fill="#4B463E">Adopted by 18,000+ paid EU teams within 90 days.</text>
+
+    <text x="139" y="62" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="4.8" font-weight="700" letter-spacing="0.7" fill="#14120F">TOOLKIT</text>
+    <rect x="139" y="67" width="17.25" height="7.5" rx="1.8" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.5"/>
+  <text x="147.625" y="72.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.4" font-weight="600" fill="#982D08">Figma</text>
+  <rect x="159.45" y="67" width="19.5" height="7.5" rx="1.8" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.5"/>
+  <text x="169.2" y="72.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.4" font-weight="600" fill="#982D08">Tokens</text>
+    <rect x="139" y="77" width="17.25" height="7.5" rx="1.8" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.5"/>
+  <text x="147.625" y="82.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.4" font-weight="600" fill="#14120F">React</text>
+  <rect x="159.45" y="77" width="16" height="7.5" rx="1.8" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.5"/>
+  <text x="167.45" y="82.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.4" font-weight="600" fill="#14120F">CSS</text>
+    <rect x="139" y="87" width="16" height="7.5" rx="1.8" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.5"/>
+  <text x="147" y="92.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.4" font-weight="600" fill="#14120F">Maze</text>
+  <rect x="158.2" y="87" width="16" height="7.5" rx="1.8" fill="#F4F1EB" stroke="#E3DFD7" stroke-width="0.5"/>
+  <text x="166.2" y="92.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.4" font-weight="600" fill="#14120F">A11y</text>
+
+    <text x="139" y="108" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="4.8" font-weight="700" letter-spacing="0.7" fill="#14120F">EDUCATION</text>
+    <text x="139" y="115" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.9" font-weight="700" fill="#14120F">B.A. Interaction Design</text>
+    <text x="139" y="120.5" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.7" font-weight="400" fill="#6E675C">KISD Cologne · 2019</text>
+
+    <text x="139" y="138" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="4.8" font-weight="700" letter-spacing="0.7" fill="#14120F">LANGUAGES</text>
+    <text x="139" y="145" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.8" font-weight="400" fill="#4B463E">German — Native</text>
+    <text x="139" y="150.5" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.8" font-weight="400" fill="#4B463E">English — C2 Fluent</text>
   
 </svg>

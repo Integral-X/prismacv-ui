@@ -2,27 +2,35 @@
   <rect width="210" height="297" fill="#FFFFFF"/>
   <rect x="0.5" y="0.5" width="209" height="296" stroke="#E3DFD7"/>
   
-    <circle cx="105" cy="24" r="11" fill="#EAE6DD"/>
-    <text x="105" y="46" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" font-weight="700" fill="#14120F">Klara Novak</text>
-    <text x="105" y="54" text-anchor="middle" font-family="system-ui,sans-serif" font-size="5" fill="#6E675C">Senior Financial Analyst · Munich / Zurich</text>
-    <rect x="20" y="61" width="170" height="0.8" fill="#14120F"/>
-    <text x="20" y="74" font-family="Georgia,serif" font-size="6" font-weight="700" letter-spacing="0.6" fill="#14120F">PROFESSIONAL EXPERIENCE</text>
-    <rect x="20" y="81" width="80" height="3.5" rx="1" fill="#14120F"/>
-    <rect x="20" y="88" width="168" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="93.5" width="156" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="99" width="140" height="2.6" rx="1" fill="#D6D0C5"/>
-    <rect x="20" y="114" width="76" height="3.5" rx="1" fill="#14120F"/>
-    <rect x="20" y="121" width="164" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="126.5" width="148" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="132" width="124" height="2.6" rx="1" fill="#D6D0C5"/>
-    <rect x="20" y="148" width="170" height="0.6" fill="#E3DFD7"/>
-    <text x="20" y="161" font-family="Georgia,serif" font-size="6" font-weight="700" letter-spacing="0.6" fill="#14120F">EDUCATION</text>
-    <rect x="20" y="168" width="96" height="3.5" rx="1" fill="#14120F"/>
-    <rect x="20" y="175" width="136" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="180.5" width="112" height="2.6" rx="1" fill="#D6D0C5"/>
-    <rect x="20" y="196" width="170" height="0.6" fill="#E3DFD7"/>
-    <text x="20" y="209" font-family="Georgia,serif" font-size="6" font-weight="700" letter-spacing="0.6" fill="#14120F">LANGUAGES &amp; SKILLS</text>
-    <rect x="20" y="217" width="156" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="222.5" width="134" height="2.6" rx="1" fill="#D6D0C5"/>
+    
+  <circle cx="105" cy="22" r="10.5" fill="#EAE6DD"/>
+  <circle cx="105" cy="20.11" r="3.36" fill="#8E877B"/>
+  <path d="M98.91 29.56 C98.91 24.73, 111.09 24.73, 111.09 29.56" fill="#8E877B"/>
+    <text x="105" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#14120F">Klara Novak</text>
+    <text x="105" y="49" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="4.1" font-weight="400" fill="#6E675C">Senior Corporate Finance &amp; M&amp;A Manager · Munich / Zurich</text>
+    <text x="105" y="55" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.8" font-weight="400" fill="#6E675C">klara.novak@dach-finance.eu  ·  +49 170 912 4401  ·  linkedin.com/in/knovak</text>
+    <rect x="18" y="60" width="174" height="0.8" fill="#14120F"/>
+
+    <text x="18" y="72" text-anchor="start" font-family="Georgia,serif" font-size="5" font-weight="700" letter-spacing="0.7" fill="#14120F">PROFESSIONAL EXPERIENCE</text>
+    <text x="18" y="80" text-anchor="start" font-family="Georgia,serif" font-size="4.6" font-weight="700" fill="#14120F">Senior M&amp;A Manager — Allianz Capital Partners</text>
+    <text x="192" y="80" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="3.9" font-weight="400" fill="#6E675C">2021 – Present</text>
+    <text x="18" y="86.5" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Executed 6 DACH infrastructure &amp; software acquisitions totaling €840M EV.</text>
+  <text x="18" y="91.9" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Built 3-statement LBO models, board memos, and post-merger KPI trackers.</text>
+
+    <text x="18" y="106" text-anchor="start" font-family="Georgia,serif" font-size="4.6" font-weight="700" fill="#14120F">Investment Banking Associate — UBS</text>
+    <text x="192" y="106" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="3.9" font-weight="400" fill="#6E675C">2018 – 2021</text>
+    <text x="18" y="112.5" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Advised DAX &amp; SMI mid-cap clients on cross-border divestitures and debt raises.</text>
+  <text x="18" y="117.9" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Managed due diligence workstreams with legal, tax, and technical advisors.</text>
+
+    <rect x="18" y="131" width="174" height="0.5" fill="#E3DFD7"/>
+    <text x="18" y="143" text-anchor="start" font-family="Georgia,serif" font-size="5" font-weight="700" letter-spacing="0.7" fill="#14120F">EDUCATION</text>
+    <text x="18" y="151" text-anchor="start" font-family="Georgia,serif" font-size="4.5" font-weight="700" fill="#14120F">M.A. Banking &amp; Finance — University of St. Gallen (HSG)</text>
+    <text x="192" y="151" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="3.9" font-weight="400" fill="#6E675C">2016 – 2018</text>
+    <text x="18" y="158" text-anchor="start" font-family="Georgia,serif" font-size="4.1" font-weight="400" fill="#4B463E">B.Sc. Economics — LMU Munich · Top 5% of class</text>
+
+    <rect x="18" y="168" width="174" height="0.5" fill="#E3DFD7"/>
+    <text x="18" y="180" text-anchor="start" font-family="Georgia,serif" font-size="5" font-weight="700" letter-spacing="0.7" fill="#14120F">QUALIFICATIONS &amp; LANGUAGES</text>
+    <text x="18" y="188" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.9" font-weight="400" fill="#4B463E">CFA Charterholder · Financial Modeling · IFRS / HGB · SAP S/4HANA · Bloomberg</text>
+    <text x="18" y="195" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.9" font-weight="600" fill="#14120F">German (Native)  ·  English (C2 Fluent)  ·  French (B2)</text>
   
 </svg>

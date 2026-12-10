@@ -2,32 +2,45 @@
   <rect width="210" height="297" fill="#FFFFFF"/>
   <rect x="0.5" y="0.5" width="209" height="296" stroke="#E3DFD7"/>
   
-    <rect x="0" y="0" width="210" height="50" fill="#FCFBF9"/>
-    <text x="105" y="24" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#14120F">Dr. Markus Hoffmann</text>
-    <text x="105" y="33" text-anchor="middle" font-family="system-ui,sans-serif" font-size="5.5" letter-spacing="1.2" fill="#4B463E">VP ENGINEERING · FRANKFURT AM MAIN</text>
-    <rect x="24" y="42" width="162" height="1.2" fill="#14120F"/>
-    <rect x="24" y="45" width="162" height="0.5" fill="#B8B1A5"/>
-    <text x="20" y="61" font-family="Georgia,serif" font-size="6.5" font-weight="700" fill="#14120F">Executive Profile</text>
-    <rect x="20" y="66" width="170" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="71.5" width="162" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="77" width="134" height="2.6" rx="1" fill="#D6D0C5"/>
-    <text x="20" y="96" font-family="Georgia,serif" font-size="6.5" font-weight="700" fill="#14120F">Leadership Experience</text>
-    <rect x="20" y="99" width="170" height="0.7" fill="#14120F"/>
-    <rect x="20" y="106" width="90" height="3.8" rx="1" fill="#14120F"/>
-    <rect x="20" y="114" width="168" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="119.5" width="158" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="125" width="146" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="130.5" width="120" height="2.6" rx="1" fill="#D6D0C5"/>
-    <rect x="20" y="144" width="84" height="3.8" rx="1" fill="#14120F"/>
-    <rect x="20" y="152" width="166" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="157.5" width="152" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="163" width="136" height="2.6" rx="1" fill="#D6D0C5"/>
-    <text x="20" y="182" font-family="Georgia,serif" font-size="6.5" font-weight="700" fill="#14120F">Education &amp; Board Advisory</text>
-    <rect x="20" y="185" width="170" height="0.7" fill="#14120F"/>
-    <rect x="20" y="192" width="102" height="3.6" rx="1" fill="#14120F"/>
-    <rect x="20" y="200" width="140" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="20" y="205.5" width="120" height="2.6" rx="1" fill="#D6D0C5"/>
-    <rect x="20" y="220" width="92" height="3.6" rx="1" fill="#14120F"/>
-    <rect x="20" y="228" width="132" height="2.6" rx="1" fill="#D6D0C5"/>
+    <rect x="0" y="0" width="210" height="48" fill="#FCFBF9"/>
+    <text x="105" y="21" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#14120F">Dr. Markus Hoffmann</text>
+    <text x="105" y="29" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="4.3" font-weight="600" letter-spacing="1.1" fill="#4B463E">VP OF ENGINEERING &amp; CLOUD ARCHITECTURE · FRANKFURT AM MAIN</text>
+    <text x="105" y="36.5" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.9" font-weight="400" fill="#6E675C">markus.hoffmann@exec.de  ·  +49 160 884 2210  ·  linkedin.com/in/mhoffmann</text>
+    <rect x="20" y="42" width="170" height="1.2" fill="#14120F"/>
+    <rect x="20" y="44.8" width="170" height="0.5" fill="#B8B1A5"/>
+
+    <text x="20" y="56" text-anchor="start" font-family="Georgia,serif" font-size="6.2" font-weight="700" fill="#14120F">Executive Summary</text>
+    <text x="20" y="63" text-anchor="start" font-family="Georgia,serif" font-size="3.9" font-weight="400" fill="#4B463E">Technology executive with 14+ years scaling regulated FinTech and B2B SaaS engineering organizations</text>
+    <text x="20" y="68.5" text-anchor="start" font-family="Georgia,serif" font-size="3.9" font-weight="400" fill="#4B463E">across Frankfurt, Zurich, and Munich. Track record delivering BaFin-compliant cloud migrations and</text>
+    <text x="20" y="74" text-anchor="start" font-family="Georgia,serif" font-size="3.9" font-weight="400" fill="#4B463E">leading 90+ engineer multi-site organizations through €120M ARR growth.</text>
+
+    <text x="20" y="88" text-anchor="start" font-family="Georgia,serif" font-size="6.2" font-weight="700" fill="#14120F">Leadership Experience</text>
+    <rect x="20" y="90.5" width="170" height="0.7" fill="#14120F"/>
+
+    <text x="20" y="99" text-anchor="start" font-family="Georgia,serif" font-size="4.8" font-weight="700" fill="#14120F">VP of Engineering — Deutsche FinTech Cloud AG</text>
+    <text x="190" y="99" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="4" font-weight="400" fill="#6E675C">2021 – Present</text>
+    <text x="20" y="104.5" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.9" font-weight="400" font-style="italic" fill="#6E675C">Frankfurt am Main, Germany</text>
+    <text x="20" y="111" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Own €18M R&amp;D budget and 95 engineers across Core Banking, Data Platform &amp; Security.</text>
+  <text x="20" y="116.4" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Delivered zero-downtime AWS Frankfurt (eu-central-1) migration passing BaFin/DORA audit.</text>
+  <text x="20" y="121.8" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Increased deployment frequency 4x while reducing engineering attrition from 16% to 5.4%.</text>
+
+    <text x="20" y="136" text-anchor="start" font-family="Georgia,serif" font-size="4.8" font-weight="700" fill="#14120F">Director of Platform Engineering — CommerzSystems GmbH</text>
+    <text x="190" y="136" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="4" font-weight="400" fill="#6E675C">2017 – 2021</text>
+    <text x="20" y="143" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Directed 42 engineers building real-time risk analytics and PSD2 Open Banking APIs.</text>
+  <text x="20" y="148.4" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Negotiated multi-year cloud vendor contracts saving €1.9M over 36 months.</text>
+
+    <text x="20" y="163" text-anchor="start" font-family="Georgia,serif" font-size="4.8" font-weight="700" fill="#14120F">Principal Architect — Allianz Technology SE</text>
+    <text x="190" y="163" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="4" font-weight="400" fill="#6E675C">2014 – 2017</text>
+    <text x="20" y="170" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Led European microservices reference architecture adopted by 12 operating entities.</text>
+
+    <text x="20" y="187" text-anchor="start" font-family="Georgia,serif" font-size="6.2" font-weight="700" fill="#14120F">Education &amp; Governance</text>
+    <rect x="20" y="189.5" width="170" height="0.7" fill="#14120F"/>
+    <text x="20" y="198" text-anchor="start" font-family="Georgia,serif" font-size="4.5" font-weight="700" fill="#14120F">Dr. rer. nat. (PhD) Computer Science — Goethe University Frankfurt</text>
+    <text x="20" y="204" text-anchor="start" font-family="Georgia,serif" font-size="4.3" font-weight="400" fill="#4B463E">Executive MBA — Frankfurt School of Finance &amp; Management</text>
+
+    <text x="20" y="220" text-anchor="start" font-family="Georgia,serif" font-size="6.2" font-weight="700" fill="#14120F">Core Competencies &amp; Languages</text>
+    <rect x="20" y="222.5" width="170" height="0.7" fill="#14120F"/>
+    <text x="20" y="231" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.9" font-weight="400" fill="#4B463E">Org Scaling · BaFin / DORA Compliance · Cloud FinOps · M&amp;A Technical Due Diligence · Enterprise SaaS</text>
+    <text x="20" y="238" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="3.9" font-weight="600" fill="#14120F">German (Native)  ·  English (C2 Fluent)  ·  French (B2)</text>
   
 </svg>

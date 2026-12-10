@@ -3,32 +3,46 @@
   <rect x="0.5" y="0.5" width="209" height="296" stroke="#E3DFD7"/>
   
     <rect x="16" y="12" width="178" height="2" fill="#BE3A0E"/>
-    <text x="16" y="34" font-family="Georgia,serif" font-size="16" font-weight="700" fill="#14120F">Clara Brandt</text>
-    <rect x="16" y="40" width="178" height="0.6" fill="#E3DFD7"/>
-    <text x="16" y="48" font-family="monospace" font-size="4.6" fill="#6E675C">BRAND &amp; DESIGN LEAD   ·   VIENNA / BERLIN   ·   CLARA@BRANDT.EU</text>
-    <rect x="16" y="53" width="178" height="0.6" fill="#E3DFD7"/>
-    <text x="16" y="68" font-family="monospace" font-size="5" font-weight="700" fill="#BE3A0E">01  PROFILE</text>
-    <rect x="16" y="74" width="174" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="79.5" width="162" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="85" width="128" height="2.6" rx="1" fill="#D6D0C5"/>
-    <text x="16" y="104" font-family="monospace" font-size="5" font-weight="700" fill="#BE3A0E">02  EXPERIENCE</text>
-    <rect x="16" y="111" width="88" height="3.8" rx="1" fill="#14120F"/>
-    <rect x="16" y="119" width="174" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="124.5" width="164" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="130" width="146" height="2.6" rx="1" fill="#D6D0C5"/>
-    <rect x="16" y="148" width="80" height="3.8" rx="1" fill="#14120F"/>
-    <rect x="16" y="156" width="170" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="161.5" width="156" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="167" width="134" height="2.6" rx="1" fill="#D6D0C5"/>
-    <text x="16" y="186" font-family="monospace" font-size="5" font-weight="700" fill="#BE3A0E">03  EDUCATION &amp; HONORS</text>
-    <rect x="16" y="193" width="96" height="3.6" rx="1" fill="#14120F"/>
-    <rect x="16" y="201" width="148" height="2.6" rx="1" fill="#D6D0C5"/>
-  <rect x="16" y="206.5" width="120" height="2.6" rx="1" fill="#D6D0C5"/>
-    <text x="16" y="226" font-family="monospace" font-size="5" font-weight="700" fill="#BE3A0E">04  CAPABILITIES</text>
-    <rect x="16" y="232" width="34" height="7.5" rx="2" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.6"/>
-  <rect x="54" y="232" width="28" height="7.5" rx="2" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.6"/>
-  <rect x="86" y="232" width="36" height="7.5" rx="2" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.6"/>
-  <rect x="126" y="232" width="30" height="7.5" rx="2" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.6"/>
-  <rect x="160" y="232" width="32" height="7.5" rx="2" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.6"/>
+    <text x="16" y="31" text-anchor="start" font-family="Georgia,serif" font-size="16" font-weight="700" fill="#14120F">Clara Brandt</text>
+    <rect x="16" y="36.5" width="178" height="0.5" fill="#E3DFD7"/>
+    <text x="16" y="43.5" text-anchor="start" font-family="monospace" font-size="3.8" font-weight="600" fill="#6E675C">HEAD OF BRAND &amp; CONTENT STRATEGY  ·  VIENNA / BERLIN  ·  CLARA@BRANDT.EU</text>
+    <rect x="16" y="47.5" width="178" height="0.5" fill="#E3DFD7"/>
+
+    <text x="16" y="60" text-anchor="start" font-family="monospace" font-size="4.8" font-weight="700" fill="#BE3A0E">01  PROFILE</text>
+    <text x="16" y="67.5" text-anchor="start" font-family="Georgia,serif" font-size="4" font-weight="400" fill="#4B463E">Editorial director and brand strategist with 9 years building high-trust publications and B2B</text>
+    <text x="16" y="73" text-anchor="start" font-family="Georgia,serif" font-size="4" font-weight="400" fill="#4B463E">content engines across DACH. Grew organic search acquisition to 420k monthly readers.</text>
+
+    <text x="16" y="87" text-anchor="start" font-family="monospace" font-size="4.8" font-weight="700" fill="#BE3A0E">02  EXPERIENCE</text>
+    <rect x="16" y="89.5" width="178" height="0.5" fill="#E3DFD7"/>
+
+    <text x="16" y="98" text-anchor="start" font-family="Georgia,serif" font-size="4.8" font-weight="700" fill="#14120F">Head of Brand &amp; Editorial — Pitch Software GmbH</text>
+    <text x="194" y="98" text-anchor="end" font-family="monospace" font-size="3.9" font-weight="400" fill="#6E675C">2022 – Present</text>
+    <text x="16" y="104.5" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Rebuilt brand voice, product messaging, and DACH launch campaigns.</text>
+  <text x="16" y="109.9" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Scaled editorial SEO &amp; newsletter channel to 85k subscribers with 44% open rate.</text>
+
+    <text x="16" y="123" text-anchor="start" font-family="Georgia,serif" font-size="4.8" font-weight="700" fill="#14120F">Senior Brand Strategist — Bitpanda</text>
+    <text x="194" y="123" text-anchor="end" font-family="monospace" font-size="3.9" font-weight="400" fill="#6E675C">2019 – 2022</text>
+    <text x="16" y="129.5" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Directed pan-European product launches across Austria, Germany, and France.</text>
+  <text x="16" y="134.9" text-anchor="start" font-family="Georgia,serif" font-size="3.8" font-weight="400" fill="#475569">• Managed 6 copywriters and external creative agencies with €1.2M annual budget.</text>
+
+    <text x="16" y="149" text-anchor="start" font-family="monospace" font-size="4.8" font-weight="700" fill="#BE3A0E">03  EDUCATION &amp; RECOGNITION</text>
+    <rect x="16" y="151.5" width="178" height="0.5" fill="#E3DFD7"/>
+    <text x="16" y="160" text-anchor="start" font-family="Georgia,serif" font-size="4.5" font-weight="700" fill="#14120F">M.A. Communication Science — University of Vienna</text>
+    <text x="194" y="160" text-anchor="end" font-family="monospace" font-size="3.9" font-weight="400" fill="#6E675C">2015 – 2017</text>
+    <text x="16" y="166.5" text-anchor="start" font-family="Georgia,serif" font-size="3.9" font-weight="400" fill="#4B463E">Red Dot Brand Communication Award Winner (2023)</text>
+
+    <text x="16" y="182" text-anchor="start" font-family="monospace" font-size="4.8" font-weight="700" fill="#BE3A0E">04  CAPABILITIES &amp; LANGUAGES</text>
+    <rect x="16" y="184.5" width="178" height="0.5" fill="#E3DFD7"/>
+    <rect x="16" y="189" width="37.5" height="7.5" rx="1.8" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.5"/>
+  <text x="34.75" y="194.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="600" fill="#982D08">Brand Strategy</text>
+  <rect x="56.7" y="189" width="35.25" height="7.5" rx="1.8" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.5"/>
+  <text x="74.325" y="194.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="600" fill="#982D08">Editorial SEO</text>
+  <rect x="95.15" y="189" width="24" height="7.5" rx="1.8" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.5"/>
+  <text x="107.15" y="194.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="600" fill="#982D08">DACH GTM</text>
+  <rect x="122.35000000000001" y="189" width="30.75" height="7.5" rx="1.8" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.5"/>
+  <text x="137.72500000000002" y="194.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="600" fill="#982D08">Copywriting</text>
+  <rect x="156.3" y="189" width="42" height="7.5" rx="1.8" fill="#FBEFE9" stroke="#F2A78B" stroke-width="0.5"/>
+  <text x="177.3" y="194.1" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="3.6" font-weight="600" fill="#982D08">Design Direction</text>
+    <text x="16" y="206" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="4" font-weight="400" fill="#4B463E">German (Native)  ·  English (C2 Fluent)  ·  Italian (B1)</text>
   
 </svg>
