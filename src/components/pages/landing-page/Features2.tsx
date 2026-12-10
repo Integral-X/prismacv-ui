@@ -25,15 +25,15 @@ const CheckIcon = () => (
 );
 
 const features1 = [
-  "Wording and readability analysis",
-  "Eliminate typos and grammatical errors",
-  "Content suggestions based on your job and experience",
+  "Checks wording, verb strength, and readability on every section",
+  "Catches typos and punctuation issues before you export to A4 PDF",
+  "Flags vague bullets and suggests concrete, measurable phrasing",
 ];
 
 const features2 = [
-  "Wording and readability analysis",
-  "Eliminate typos and grammatical errors",
-  "Content suggestions based on your job and experience",
+  "Follows DIN 5008 structure: recipient header, date, and subject line",
+  "Includes earliest start date (Eintrittstermin) and gross EUR salary range",
+  "Preview on an A4 sheet, copy plain text, or print directly to PDF",
 ];
 
 export const Features2 = () => {
@@ -45,11 +45,11 @@ export const Features2 = () => {
           {/* Left Content */}
           <div className="space-y-6">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight">
-              Ensure your resume is free of grammar and punctuation errors.
+              Check grammar and clarity before you send.
             </h2>
             <p className="text-lg text-muted-foreground">
-              A built-in content checker tool helping you stay on top of grammar
-              errors and analysis
+              Run inline grammar and readability checks directly inside the CV
+              and Anschreiben editors.
             </p>
             <ul className="space-y-4">
               {features1.map((feature, index) => (
@@ -91,11 +91,11 @@ export const Features2 = () => {
           {/* Right Content */}
           <div className="space-y-6 order-1 lg:order-2">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight">
-              Personalize Your Resume for Each Application
+              Draft DIN 5008 Anschreiben from your CV
             </h2>
             <p className="text-lg text-muted-foreground">
-              A built-in content checker tool helping you stay on top of grammar
-              errors and analysis
+              Link a CV, paste the job description, and generate a structured
+              German cover letter ready for Mittelstand and tech hiring teams.
             </p>
             <ul className="space-y-4">
               {features2.map((feature, index) => (

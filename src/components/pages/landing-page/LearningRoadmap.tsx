@@ -5,9 +5,9 @@ import Link from "next/link";
 const roadmapSteps = [
   {
     id: 1,
-    title: "Choose Your Track",
+    title: "Build Your Lebenslauf",
     description:
-      "learning paths tailored to your career goals and current skill level",
+      "Start from our German tabular Lebenslauf template or import your existing PDF or LinkedIn profile.",
     icon: (
       <svg
         className="w-8 h-8 text-content-inverse"
@@ -27,9 +27,9 @@ const roadmapSteps = [
   },
   {
     id: 2,
-    title: "Master the Basics",
+    title: "Draft DIN 5008 Anschreiben",
     description:
-      "Build a strong foundation with fundamentals covering essential concepts and best",
+      "Generate a German-format cover letter with your start date and gross EUR salary expectation, then print to A4 PDF.",
     icon: (
       <svg
         className="w-8 h-8 text-content-inverse"
@@ -48,9 +48,9 @@ const roadmapSteps = [
   },
   {
     id: 3,
-    title: "Build Real Project",
+    title: "Score Against Job Ads",
     description:
-      "learning paths tailored to your career goals and current skill level",
+      "Paste the job posting into the ATS Scorer to catch missing stack keywords and close skill gaps.",
     icon: (
       <svg
         className="w-8 h-8 text-content-inverse"
@@ -69,9 +69,9 @@ const roadmapSteps = [
   },
   {
     id: 4,
-    title: "Validate Skills & Grow",
+    title: "Prepare for Interviews",
     description:
-      "Apply your skills to real- world projects that you can add to your portfolio immediately",
+      "Practice Germany Tech & Relocation questions covering Gehaltsvorstellung, Kündigungsfrist, Probearbeit, and ANABIN.",
     icon: (
       <svg
         className="w-8 h-8 text-content-inverse"
@@ -97,11 +97,11 @@ export const LearningRoadmap = () => {
         {/* Section Title */}
         <div className="text-center mb-12 md:mb-16 max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold mb-4">
-            Your Personalized Learning Roadmap
+            Four Steps From First Draft to Interview
           </h2>
           <p className="text-lg text-muted-foreground">
-            A structured path designed to take you from beginner to expert, with
-            clear milestones and real-world projects along the way
+            One workflow for German applications: Lebenslauf, DIN 5008
+            Anschreiben, ATS keyword check, and relocation interview prep.
           </p>
         </div>
 

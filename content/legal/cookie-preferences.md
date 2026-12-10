@@ -1,12 +1,12 @@
 # Cookie Preferences
 
-PrismaCV uses cookies to keep your session active, improve reliability, and understand product usage.
+ExpatDE Career uses cookies to keep your session active, improve reliability, and understand product usage.
 
 ## Cookie categories
 
 ### Required cookies
 
-These cookies are necessary for authentication, security, and core product behavior. They cannot be disabled while using PrismaCV.
+These cookies are necessary for authentication, security, and core product behavior. They cannot be disabled while using ExpatDE Career.
 
 ### Analytics cookies
 
@@ -24,4 +24,4 @@ These cookies support experiments and feature quality measurements. They are opt
 
 ## Contact
 
-Questions about cookies can be sent to [support@prismacv.com](mailto:support@prismacv.com).
+Questions about cookies can be sent to [hello@expatde.com](mailto:hello@expatde.com).

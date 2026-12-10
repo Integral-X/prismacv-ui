@@ -49,7 +49,7 @@ export function DashboardPageClient({
   const displayName =
     user?.name?.trim() || user?.email.split("@")[0] || "there";
   const navbarUser: NavbarUser = user ?? {
-    email: "guest@prismacv.app",
+    email: "guest@expatde.com",
     name: "Guest",
   };
 

@@ -255,7 +255,7 @@ export const SignupForm = ({
           htmlFor="marketingEmails"
           className="text-sm text-content-secondary cursor-pointer select-none"
         >
-          Email me tailored resume advice & updates from Prisma CV
+          Email me Germany job-market guides and updates from ExpatDE
         </label>
       </div>
 

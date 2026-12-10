@@ -1,6 +1,6 @@
 # Privacy Policy
 
-PrismaCV helps job seekers build resumes, cover letters, and career workflows. This policy explains what information we collect and how we use it.
+ExpatDE Career helps job seekers build resumes, cover letters, and career workflows. This policy explains what information we collect and how we use it.
 
 ## Information we collect
 
@@ -11,7 +11,7 @@ PrismaCV helps job seekers build resumes, cover letters, and career workflows. T
 
 ## How we use your information
 
-- To provide and improve PrismaCV features.
+- To provide and improve ExpatDE Career features.
 - To authenticate users and protect account access.
 - To process subscription billing and manage plan entitlements.
 - To investigate incidents, prevent abuse, and comply with legal obligations.
@@ -22,7 +22,7 @@ We retain account and resume data while your account is active. You can request 
 
 ## Data sharing
 
-We do not sell personal information. We share data only with service providers needed to run PrismaCV, such as hosting, analytics, and payment processors. These providers process data under contractual obligations.
+We do not sell personal information. We share data only with service providers needed to run ExpatDE Career, such as hosting, analytics, and payment processors. These providers process data under contractual obligations.
 
 ## Your controls
 
@@ -32,4 +32,4 @@ We do not sell personal information. We share data only with service providers n
 
 ## Contact
 
-For privacy questions, contact [support@prismacv.com](mailto:support@prismacv.com).
+For privacy questions, contact [hello@expatde.com](mailto:hello@expatde.com).

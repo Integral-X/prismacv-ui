@@ -117,7 +117,7 @@ export function DashboardSidebar({
             <p className="text-sm font-semibold">Upgrade Pro!</p>
           </div>
           <p className="mb-3 text-xs leading-relaxed text-content-secondary">
-            Unlock unlimited resumes, AI optimization, and priority support.
+            Get unlimited CVs, DIN 5008 Anschreiben drafts, and full ATS checks.
           </p>
           <Button className="w-full" size="sm" asChild>
             <Link href="/settings/billing">Upgrade Now</Link>

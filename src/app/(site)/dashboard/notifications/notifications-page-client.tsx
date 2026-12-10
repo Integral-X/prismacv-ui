@@ -16,7 +16,7 @@ export function NotificationsPageClient({
 }: NotificationsPageClientProps) {
   const router = useRouter();
   const navbarUser: NavbarUser = user ?? {
-    email: "guest@prismacv.app",
+    email: "guest@expatde.com",
     name: "Guest",
   };
 

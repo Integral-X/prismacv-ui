@@ -1,12 +1,12 @@
 # Terms of Service
 
-By using PrismaCV, you agree to these terms. If you do not agree, do not use the service.
+By using ExpatDE Career, you agree to these terms. If you do not agree, do not use the service.
 
 ## Eligibility and accounts
 
 - You are responsible for maintaining the security of your account credentials.
 - You must provide accurate information and keep it up to date.
-- You may not use PrismaCV for unlawful or abusive behavior.
+- You may not use ExpatDE Career for unlawful or abusive behavior.
 
 ## Acceptable use
 
@@ -24,16 +24,16 @@ You agree not to:
 
 ## Intellectual property
 
-PrismaCV and its software, branding, and documentation are owned by PrismaCV or its licensors. You retain ownership of content you create in your account.
+ExpatDE Career and its software, branding, and documentation are owned by ExpatDE Career or its licensors. You retain ownership of content you create in your account.
 
 ## Service availability
 
-We work to keep PrismaCV available but do not guarantee uninterrupted service. We may update, suspend, or discontinue features when necessary.
+We work to keep ExpatDE Career available but do not guarantee uninterrupted service. We may update, suspend, or discontinue features when necessary.
 
 ## Limitation of liability
 
-To the maximum extent permitted by law, PrismaCV is not liable for indirect, incidental, special, or consequential damages arising from use of the service.
+To the maximum extent permitted by law, ExpatDE Career is not liable for indirect, incidental, special, or consequential damages arising from use of the service.
 
 ## Contact
 
-For legal inquiries, contact [support@prismacv.com](mailto:support@prismacv.com).
+For legal inquiries, contact [hello@expatde.com](mailto:hello@expatde.com).

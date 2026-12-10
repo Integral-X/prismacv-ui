@@ -70,7 +70,8 @@ export function CoverLettersPageClient({
             Cover Letters
           </h1>
           <p className="text-sm text-content-secondary">
-            Create tailored cover letters from your CV data
+            Draft DIN 5008 Anschreiben and cover letters directly from your CV
+            data
           </p>
         </div>
         <Button onClick={handleCreate} disabled={isPending}>

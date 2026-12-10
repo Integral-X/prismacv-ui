@@ -58,7 +58,7 @@ export function JobsPageClient({
   const [jobPendingDelete, setJobPendingDelete] = useState<Job | null>(null);
 
   const navbarUser: NavbarUser = user ?? {
-    email: "guest@prismacv.app",
+    email: "guest@expatde.com",
     name: "Guest",
   };
 

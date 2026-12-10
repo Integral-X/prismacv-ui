@@ -46,9 +46,9 @@ const customizationFeatures = [
         </text>
       </svg>
     ),
-    title: "Custom Typography",
+    title: "Tabular Lebenslauf & Two-Column Layouts",
     description:
-      "Select from premium fonts and customize text styles to match your personal brand.",
+      "Switch between our German tabular Lebenslauf, single-column classic, and two-column templates without re-entering data.",
   },
   {
     icon: (
@@ -72,9 +72,9 @@ const customizationFeatures = [
         <circle cx="16" cy="12" r="2" className="fill-feedback-warning" />
       </svg>
     ),
-    title: "Color Customization",
+    title: "Section Ordering & Visibility",
     description:
-      "Pick your perfect color scheme with our intuitive palette selector and live preview.",
+      "Reorder sections, rename headings for German or English roles, and hide sections that are not relevant.",
   },
   {
     icon: (
@@ -102,32 +102,32 @@ const customizationFeatures = [
         />
       </svg>
     ),
-    title: "Easy Configuration",
+    title: "Clean A4 PDF Export",
     description:
-      "Fine-tune every detail with simple, intuitive controls for a truly personalized result.",
+      "Export print-ready A4 PDFs with consistent margins, readable text layers, and a shareable public link.",
   },
 ];
 
 const atsFeatures = [
-  "Integrate relevant keywords that match job descriptions and industry standards.",
-  "Automatically adjust your resume to be ATS-friendly, improving your chances of landing an interview.",
-  "Automatically adjust your resume to be ATS-friendly, improving your chances of landing an interview.",
+  "Compare your CV against any German or English job description to see matched and missing keywords.",
+  "Structured plain-text hierarchy parsed cleanly by Personio, Workday, and Greenhouse.",
+  "Actionable section-by-section feedback instead of vague scores.",
 ];
 
 const resumeSections = [
   {
-    text: "Professional sections like ",
-    highlights: ["Experience", "Skills", "Summary", "Education"],
+    text: "Core career sections: ",
+    highlights: ["Work Experience", "Education", "Skills", "Summary"],
   },
   {
-    text: "Personal sections like ",
-    highlights: ["Strengths", "Quotes", "Books", "Interests", "My Time"],
+    text: "Technical and project proof: ",
+    highlights: ["Projects", "Certifications", "Custom Sections"],
   },
   {
-    text: "Other sections like ",
-    highlights: ["Certifications", "Awards", "Achievements", "Languages"],
+    text: "German-market essentials: ",
+    highlights: ["Languages (CEFR)", "MM/YYYY Date Rail"],
     extraText: " and ",
-    extraHighlights: ["References"],
+    extraHighlights: ["Place & Date Footer"],
   },
 ];
 
@@ -140,11 +140,11 @@ export const Features4 = () => {
           {/* Left Content */}
           <div className="space-y-6">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight">
-              Customize Every Detail
+              Control Layout Without Fighting Word
             </h2>
             <p className="text-lg text-muted-foreground">
-              Create a resume that stands out with powerful customization tools
-              designed for
+              Edit structured fields once and render clean A4 pages that stay
+              aligned when you add or reorder roles.
             </p>
             <ul className="space-y-6">
               {customizationFeatures.map((feature, index) => (
@@ -193,11 +193,11 @@ export const Features4 = () => {
           {/* Right Content */}
           <div className="space-y-6 order-1 lg:order-2">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight">
-              Boost Your Resume&apos;s ATS Score
+              Check ATS Keyword Coverage
             </h2>
             <p className="text-lg text-muted-foreground">
-              Make sure your resume gets past applicant tracking systems and
-              lands in the recruiter&apos;s hands.
+              Verify how your Lebenslauf matches the job description before you
+              submit through a German recruiter portal.
             </p>
             <ul className="space-y-4">
               {atsFeatures.map((feature, index) => (
@@ -217,7 +217,7 @@ export const Features4 = () => {
           {/* Left Content */}
           <div className="space-y-6">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight">
-              We offer resume sections for every profession.
+              Structured Sections Expected by German Recruiters
             </h2>
             <ul className="space-y-4">
               {resumeSections.map((section, index) => (

@@ -45,7 +45,7 @@ export const TemplatePicker = () => {
       <div className="container mx-auto px-4">
         {/* Section Title */}
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-center mb-8 text-content-primary">
-          Pick the Perfect Resume Template
+          German Lebenslauf &amp; ATS-Ready CV Templates
         </h2>
 
         {/* Carousel Container */}

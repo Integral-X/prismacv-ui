@@ -36,7 +36,7 @@ const pricingTiers: PricingTier[] = [
     monthlyPrice: 19,
     yearlyPrice: 14,
     features: [
-      "Unlimited German Lebenslauf & tailored CVs",
+      "Unlimited German Lebenslauf & role-specific CVs",
       "AI DIN 5008 Anschreiben generator & PDF export",
       "Unlimited ATS job-description scoring & rewrites",
       "AI bullet impact & German-market style feedback",
@@ -109,9 +109,9 @@ export const Pricing = () => {
             Transparent EUR Pricing for Your Move to Germany
           </h2>
           <p className="text-lg text-muted-foreground mb-8">
-            Start free with our German Lebenslauf builder, or unlock full AI
-            Anschreiben generation and unlimited ATS matching with ExpatDE
-            Career Pro.
+            Start free with the German Lebenslauf builder, or upgrade to ExpatDE
+            Career Pro for full DIN 5008 Anschreiben drafts and unlimited ATS
+            checks.
           </p>
 
           {/* Toggle Switch */}

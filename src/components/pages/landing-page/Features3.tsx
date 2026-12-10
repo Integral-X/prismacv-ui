@@ -25,26 +25,26 @@ const CheckIcon = () => (
 );
 
 const courseFeatures = [
-  "Curated Couses",
+  "Curated Courses",
   "Role-Based Learning",
-  "Verified Platforms",
+  "Official Documentation & Free Resources",
 ];
 
 const skillGapFeatures = [
   {
     title: "Role-Based Assessment",
     description:
-      "Choose from 50+ roles and get a personalized skill gap analysis tailored to industry standards.",
+      "Compare your current CV skills against core requirements for software, data, product, and DevOps roles.",
   },
   {
-    title: "Real-Time Recommendations",
+    title: "Direct Resource Links",
     description:
-      "Receive instant course suggestions and learning paths based on your current skill level.",
+      "Get concrete courses and official docs mapped to each missing skill.",
   },
   {
-    title: "Track Your Progress",
+    title: "Progress Tracking",
     description:
-      "Monitor your skill development with detailed analytics and achievement milestones.",
+      "Log completion from 0% to 100% as you close gaps before technical interviews.",
   },
 ];
 
@@ -57,13 +57,12 @@ export const Features3 = () => {
           {/* Left Content */}
           <div className="space-y-6">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight">
-              Course Recommendations{" "}
-              <span className="text-primary">Just for You</span>
+              Role-Mapped Learning{" "}
+              <span className="text-primary">Resources</span>
             </h2>
             <p className="text-lg text-muted-foreground">
-              We match you with top-rated courses tailored to your goals and
-              skill level, so you always know what to learn next from beginner
-              basics to advanced mastery.
+              See which technical skills are missing for your target German role
+              and jump straight to vetted courses and official documentation.
             </p>
             <ul className="space-y-4">
               {courseFeatures.map((feature, index) => (
@@ -105,11 +104,11 @@ export const Features3 = () => {
           {/* Right Content */}
           <div className="space-y-6 order-1 lg:order-2">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight">
-              Identify Your Skill Gaps Instantly
+              Spot Skill Gaps Before You Apply
             </h2>
             <p className="text-lg text-muted-foreground">
-              Select your target role and get a comprehensive analysis of your
-              skills with personalized learning paths.
+              Pick your target engineering or product role to see covered
+              skills, missing skills, and a step-by-step roadmap.
             </p>
             <ul className="space-y-6">
               {skillGapFeatures.map((feature, index) => (

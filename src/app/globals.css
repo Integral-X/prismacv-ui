@@ -235,6 +235,74 @@
   text-transform: uppercase;
 }
 
+/* ── ExpatDE Brand Signature ("The Record") ── */
+.flag-de {
+  background: linear-gradient(
+    to bottom,
+    #14120f 0%,
+    #14120f 33.33%,
+    #dd0000 33.33%,
+    #dd0000 66.66%,
+    #ffce00 66.66%,
+    #ffce00 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.dark .flag-de,
+.flag-de.flag-de--on-dark {
+  background: linear-gradient(
+    to bottom,
+    #e5e4df 0%,
+    #e5e4df 33.33%,
+    #dd0000 33.33%,
+    #dd0000 66.66%,
+    #ffce00 66.66%,
+    #ffce00 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.masthead-wordmark,
+.footer-wordmark {
+  font-family:
+    var(--font-schibsted-grotesk),
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.055em;
+}
+
+.editorial-display {
+  font-family: var(--font-fraunces), "Iowan Old Style", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.028em;
+  line-height: 1.05;
+}
+
+.meta-tech {
+  font-family:
+    var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.eyebrow {
+  font-family:
+    var(--font-schibsted-grotesk),
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
 @layer components {
   .container {
     @apply w-full mx-auto px-4;

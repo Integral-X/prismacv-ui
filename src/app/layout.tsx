@@ -40,35 +40,11 @@ export const metadata: Metadata = {
   robots: "index, follow",
   icons: {
     icon: [
-      {
-        url: "/images/favicon/favicon-16x16.png",
-        sizes: "16x16",
-        type: "image/png",
-      },
-      {
-        url: "/images/favicon/favicon-32x32.png",
-        sizes: "32x32",
-        type: "image/png",
-      },
-      {
-        url: "/images/favicon/android-chrome-192x192.png",
-        sizes: "192x192",
-        type: "image/png",
-      },
-      {
-        url: "/images/favicon/android-chrome-512x512.png",
-        sizes: "512x512",
-        type: "image/png",
-      },
-      { url: "/images/favicon/favicon.ico", sizes: "any" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon.jpg", type: "image/jpeg" },
     ],
-    apple: [
-      {
-        url: "/images/favicon/apple-touch-icon.png",
-        sizes: "180x180",
-        type: "image/png",
-      },
-    ],
+    shortcut: "/favicon.svg",
+    apple: "/favicon.jpg",
   },
   manifest: "/site.webmanifest",
   openGraph: {
@@ -81,9 +57,9 @@ export const metadata: Metadata = {
       "Build ATS-ready German Lebenslauf CVs, DIN 5008 Anschreiben cover letters, and prepare for Germany tech interviews.",
     images: [
       {
-        url: "/images/landing-page/hero_1.svg",
-        width: 852,
-        height: 608,
+        url: "/og-default.jpg",
+        width: 1200,
+        height: 630,
         alt: "ExpatDE Career — German Lebenslauf & Anschreiben Builder",
       },
     ],
@@ -93,7 +69,7 @@ export const metadata: Metadata = {
     title: "ExpatDE Career — German Lebenslauf, Anschreiben & ATS Builder",
     description:
       "Build ATS-ready German Lebenslauf CVs, DIN 5008 Anschreiben cover letters, and prepare for Germany tech interviews.",
-    images: ["/images/landing-page/hero_1.svg"],
+    images: ["/og-default.jpg"],
     creator: "@expatde",
   },
 };

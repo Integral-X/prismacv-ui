@@ -46,7 +46,7 @@ export function DocumentsPageClient({
   );
 
   const navbarUser: NavbarUser = user ?? {
-    email: "guest@prismacv.app",
+    email: "guest@expatde.com",
     name: "Guest",
   };
 
