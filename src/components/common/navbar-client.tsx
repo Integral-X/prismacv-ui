@@ -16,6 +16,7 @@ import { EXPATDE_SITE_URL } from "@/shared/config/brand";
 
 import { Button } from "../ui/button";
 import { BrandLogo } from "./brand-logo";
+import { ThemeToggle } from "./theme-toggle";
 import { UserAccountMenu } from "./user-account-menu";
 
 interface RouteProps {
@@ -84,20 +85,20 @@ export function NavbarClient({ currentUser }: NavbarClientProps) {
   return (
     <>
       {/* Tier 1: ExpatDE dark-ink trust strip */}
-      <div className="hidden bg-content-primary text-content-inverse md:block">
+      <div className="hidden bg-surface-dark text-text-on-dark md:block">
         <div className="mx-auto flex h-9 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
-          <span className="text-[0.78rem] text-content-inverse/75">
+          <span className="text-[0.78rem] text-text-on-dark/75">
             German Lebenslauf, DIN 5008 Anschreiben &amp; ATS Career Suite by
             ExpatDE.
           </span>
-          <div className="meta-tech flex items-center gap-5 text-[0.68rem] tracking-[0.07em] text-content-inverse/65">
+          <div className="meta-tech flex items-center gap-5 text-[0.68rem] tracking-[0.07em] text-text-on-dark/65">
             <span>DIN 5008</span>
             <span>EU Blue Card &amp; Chancenkarte</span>
             <a
               href={EXPATDE_SITE_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-content-inverse/85 underline decoration-content-inverse/30 underline-offset-2 transition-colors hover:text-content-inverse"
+              className="inline-flex items-center gap-1 text-text-on-dark/85 underline decoration-text-on-dark/30 underline-offset-2 transition-colors hover:text-text-on-dark"
             >
               expatde.com
               <ArrowUpRight className="size-3" aria-hidden />
@@ -154,7 +155,8 @@ export function NavbarClient({ currentUser }: NavbarClientProps) {
           </nav>
 
           {/* Desktop actions */}
-          <div className="hidden items-center gap-3 md:flex">
+          <div className="hidden items-center gap-2 md:flex">
+            <ThemeToggle />
             {showAccountMenu && currentUser ? (
               <UserAccountMenu user={currentUser} />
             ) : null}
@@ -166,7 +168,8 @@ export function NavbarClient({ currentUser }: NavbarClientProps) {
           </div>
 
           {/* Mobile controls */}
-          <span className="flex items-center gap-2 md:hidden">
+          <span className="flex items-center gap-1.5 md:hidden">
+            <ThemeToggle />
             {showAccountMenu && currentUser ? (
               <UserAccountMenu user={currentUser} />
             ) : null}

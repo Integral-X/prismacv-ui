@@ -8,6 +8,7 @@ import { Sparkles } from "lucide-react";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { BrandLogo } from "@/components/common/brand-logo";
+import { ThemeToggle } from "@/components/common/theme-toggle";
 import { cn } from "@/lib/utils";
 
 import {
@@ -69,7 +70,7 @@ export function DashboardSidebar({
       className="flex h-full w-60 shrink-0 flex-col border-r border-subtle bg-surface-card"
       aria-label="Dashboard navigation"
     >
-      <div className="flex justify-center px-5 pt-5 pb-4">
+      <div className="flex items-center justify-between px-4 pt-5 pb-4">
         <Link
           href="/dashboard"
           className="transition-opacity hover:opacity-90"
@@ -77,6 +78,7 @@ export function DashboardSidebar({
         >
           <BrandLogo />
         </Link>
+        <ThemeToggle />
       </div>
 
       <div className="px-4 pb-2">

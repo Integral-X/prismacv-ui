@@ -89,7 +89,7 @@ export const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="mt-auto bg-content-primary text-content-inverse">
+    <footer className="mt-auto bg-surface-dark text-text-on-dark">
       {/* 2px ExpatDE signal-orange structural rule */}
       <div className="h-0.5 bg-primary" aria-hidden="true" />
 

@@ -54,6 +54,8 @@
   --color-surface-page: var(--color-surface-page);
   --color-surface-card: var(--color-surface-card);
   --color-surface-elevated: var(--color-surface-elevated);
+  --color-surface-dark: var(--color-surface-dark);
+  --color-text-on-dark: var(--color-text-on-dark);
 
   /* Content colors (use as text-content-primary, text-content-secondary, etc.) */
   --color-content-primary: var(--color-content-primary);
@@ -81,6 +83,8 @@
 :root {
   /* Synced with ExpatDE "The Record" design system (warm paper, deep ink, signal orange) */
   --radius: 0.375rem;
+  --color-surface-dark: #14120f;
+  --color-text-on-dark: #f3efe7;
   --background: #fcfbf9;
   --foreground: #14120f;
   --card: #ffffff;
@@ -116,6 +120,23 @@
 
 .dark {
   /* Synced with ExpatDE warm-neutral dark theme */
+  color-scheme: dark;
+  --color-surface-page: #14120f;
+  --color-surface-card: #1b1814;
+  --color-surface-elevated: #1f1c17;
+  --color-surface-dark: #0c0a08;
+  --color-text-on-dark: #f3efe7;
+  --color-content-primary: #f3efe7;
+  --color-content-secondary: #c4bdb2;
+  --color-content-tertiary: #a69e92;
+  --color-content-muted: #a69e92;
+  --color-content-inverse: #ffffff;
+  --color-border-subtle: #332e27;
+  --color-border-DEFAULT: #332e27;
+  --color-border-strong: #6b6459;
+  --color-border-interactive: #e65f2a;
+  --color-interactive-link: #e65f2a;
+  --color-interactive-link-hover: #f28357;
   --background: #14120f;
   --foreground: #f3efe7;
   --card: #1b1814;
