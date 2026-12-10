@@ -102,7 +102,7 @@ export const Pricing = () => {
       className="py-16 md:py-20 bg-linear-to-b from-background to-surface-page"
       id="pricing"
     >
-      <div className="container mx-auto px-4">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12 max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold mb-4">
@@ -161,7 +161,7 @@ export const Pricing = () => {
         </div>
 
         {/* Pricing Cards */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {pricingTiers.map((tier) => (
             <div
               key={tier.name}

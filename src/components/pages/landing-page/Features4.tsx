@@ -135,7 +135,7 @@ export const Features4 = () => {
   return (
     <div className="py-16 md:py-20">
       {/* Feature 5 - Customize Every Detail */}
-      <section className="container mx-auto px-4 mb-24 md:mb-32">
+      <section className="mx-auto mb-24 w-full max-w-7xl px-4 sm:px-6 md:mb-32 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Content */}
           <div className="space-y-6">
@@ -177,7 +177,7 @@ export const Features4 = () => {
       </section>
 
       {/* Feature 6 - ATS Score */}
-      <section className="container mx-auto px-4 mb-24 md:mb-32">
+      <section className="mx-auto mb-24 w-full max-w-7xl px-4 sm:px-6 md:mb-32 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Image */}
           <div className="relative order-2 lg:order-1">
@@ -212,7 +212,7 @@ export const Features4 = () => {
       </section>
 
       {/* Feature 7 - Resume Sections */}
-      <section className="container mx-auto px-4">
+      <section className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Content */}
           <div className="space-y-6">

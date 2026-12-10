@@ -54,8 +54,8 @@ export function OnboardingPageClient() {
 
   return (
     <>
-      <main className="flex-1 flex flex-col items-center py-12 md:py-16 px-4 relative">
-        <div className="container max-w-5xl mx-auto animate-fade-in w-full">
+      <main className="relative flex flex-1 flex-col items-center py-12 md:py-16">
+        <div className="mx-auto w-full max-w-5xl animate-fade-in px-4 sm:px-6 lg:px-8">
           {/* Stepper */}
           <div className="mb-8 md:mb-12">
             <OnboardingStepper currentStep={1} totalSteps={3} />

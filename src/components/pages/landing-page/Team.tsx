@@ -87,7 +87,10 @@ export const Team = () => {
   };
 
   return (
-    <section id="team" className="container py-24 sm:py-32">
+    <section
+      id="team"
+      className="mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8"
+    >
       <h2 className="text-3xl md:text-4xl font-bold text-center">
         Meet Our Expert Team
       </h2>

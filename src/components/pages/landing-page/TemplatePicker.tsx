@@ -64,7 +64,7 @@ export const TemplatePicker = () => {
       id="templates"
       className="relative overflow-hidden border-y border-border-subtle bg-surface-elevated py-16 md:py-20"
     >
-      <div className="container mx-auto px-4">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-10 max-w-2xl text-center">
           <p className="eyebrow mb-2 text-primary">12 Curated A4 Layouts</p>
           <h2 className="text-3xl font-semibold text-content-primary md:text-4xl lg:text-5xl">
@@ -77,7 +77,7 @@ export const TemplatePicker = () => {
           </p>
         </div>
 
-        <div className="relative mx-auto max-w-6xl">
+        <div className="relative w-full">
           <Carousel
             setApi={setApi}
             className="w-full"

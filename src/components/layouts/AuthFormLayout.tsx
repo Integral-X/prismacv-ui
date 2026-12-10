@@ -18,7 +18,7 @@ export const AuthFormLayout = ({ children }: AuthFormLayoutProps) => {
     <div className="relative flex min-h-screen flex-col overflow-hidden bg-surface-page">
       {/* Header - Logo only */}
       <header className="relative z-10 w-full">
-        <div className="container flex h-14 items-center px-4">
+        <div className="mx-auto flex h-16 w-full max-w-7xl items-center px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
             className="flex items-center transition-opacity hover:opacity-90"

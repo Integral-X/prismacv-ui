@@ -6,7 +6,7 @@ import Image from "next/image";
 export const Hero = () => {
   return (
     <section className="relative overflow-hidden">
-      <div className="container relative z-10 px-0">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pt-8 sm:px-6 lg:px-8 lg:pt-12">
         <div className="grid lg:grid-cols-2 items-center gap-8 lg:gap-12">
           {/* Left Content */}
           <div className="text-center lg:text-left space-y-6 pb-8 lg:pb-32">

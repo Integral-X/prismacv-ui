@@ -10,7 +10,7 @@ export function RelocationEcosystem() {
       id="relocation-tools"
       className="border-y border-border-subtle bg-surface-page py-16 md:py-20"
     >
-      <div className="container mx-auto px-4">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-12 max-w-3xl text-center">
           <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
             <Compass className="size-3.5" aria-hidden />

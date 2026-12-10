@@ -117,16 +117,16 @@
 <stop offset="1" stop-color="#C5E0DC"/>
 </linearGradient>
 <linearGradient id="paint1_linear_5658_7438" x1="429.5" y1="106.5" x2="455" y2="149.001" gradientUnits="userSpaceOnUse">
-<stop stop-color="#6A6EF2"/>
-<stop offset="1" stop-color="#A97DDB"/>
+<stop stop-color="#BE3A0E"/>
+<stop offset="1" stop-color="#E65F2A"/>
 </linearGradient>
 <linearGradient id="paint2_linear_5658_7438" x1="477.287" y1="85.9682" x2="494.107" y2="114.001" gradientUnits="userSpaceOnUse">
-<stop stop-color="#6A6EF2"/>
-<stop offset="1" stop-color="#A97DDB"/>
+<stop stop-color="#BE3A0E"/>
+<stop offset="1" stop-color="#E65F2A"/>
 </linearGradient>
 <linearGradient id="paint3_linear_5658_7438" x1="480.181" y1="59.2022" x2="492.66" y2="80.0007" gradientUnits="userSpaceOnUse">
-<stop stop-color="#6A6EF2"/>
-<stop offset="1" stop-color="#A97DDB"/>
+<stop stop-color="#BE3A0E"/>
+<stop offset="1" stop-color="#E65F2A"/>
 </linearGradient>
 <clipPath id="clip0_5658_7438">
 <path d="M0 19C0 8.50658 8.50659 0 19 0H540C550.493 0 559 8.50659 559 19V510C559 520.493 550.493 529 540 529H19C8.50658 529 0 520.493 0 510V19Z" fill="white"/>

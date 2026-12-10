@@ -40,7 +40,7 @@ export const Features2 = () => {
   return (
     <div className="py-16 md:py-20">
       {/* Feature 1 - Grammar Checker */}
-      <section className="container mx-auto px-4 mb-24 md:mb-32">
+      <section className="mx-auto mb-24 w-full max-w-7xl px-4 sm:px-6 md:mb-32 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Content */}
           <div className="space-y-6">
@@ -75,7 +75,7 @@ export const Features2 = () => {
       </section>
 
       {/* Feature 2 - Personalize Resume */}
-      <section className="container mx-auto px-4">
+      <section className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Image */}
           <div className="relative order-2 lg:order-1">

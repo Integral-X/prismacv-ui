@@ -93,7 +93,7 @@ const roadmapSteps = [
 export const LearningRoadmap = () => {
   return (
     <section className="py-16 md:py-20 bg-surface-page">
-      <div className="container mx-auto px-4">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Title */}
         <div className="text-center mb-12 md:mb-16 max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold mb-4">
@@ -106,7 +106,7 @@ export const LearningRoadmap = () => {
         </div>
 
         {/* Roadmap Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {roadmapSteps.map((step) => (
             <div
               key={step.id}

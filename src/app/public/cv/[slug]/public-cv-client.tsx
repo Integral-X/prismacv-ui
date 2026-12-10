@@ -13,7 +13,7 @@ export function PublicCvClient({ cv }: PublicCvClientProps) {
   return (
     <div className="min-h-screen bg-surface-primary">
       <header className="border-b border-subtle bg-surface-card">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
           <div>
             <p className="text-xs font-medium uppercase tracking-wide text-content-muted">
               Shared resume

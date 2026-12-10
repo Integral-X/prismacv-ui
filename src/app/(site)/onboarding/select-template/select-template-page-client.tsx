@@ -73,8 +73,8 @@ export function SelectTemplatePageClient() {
 
   return (
     <>
-      <main className="flex-1 flex flex-col py-8 md:py-12 px-4 relative">
-        <div className="container max-w-7xl mx-auto animate-fade-in w-full">
+      <main className="relative flex flex-1 flex-col py-8 md:py-12">
+        <div className="mx-auto w-full max-w-7xl animate-fade-in px-4 sm:px-6 lg:px-8">
           {/* Stepper */}
           <div className="mb-6 md:mb-8">
             <OnboardingStepper currentStep={3} totalSteps={3} />
@@ -101,7 +101,7 @@ export function SelectTemplatePageClient() {
           </div>
 
           {/* Template Selector Component */}
-          <div className="mb-8 px-4">
+          <div className="mb-8">
             <TemplateSelector
               onSelect={handleTemplateSelect}
               selectedTemplate={selectedTemplate}
