@@ -27,15 +27,18 @@ export const Hero = () => {
                 className="w-auto h-auto"
               />
             </div>
-            <section className="text-[48px] font-medium leading-none">
+            <section className="text-[44px] sm:text-[48px] font-medium leading-[1.08] tracking-tight">
               <h1 className="inline">
-                <span className="inline text-primary">PrismaCV</span> Builder
-                makes your profile stand out at leading companies.
+                <span className="inline text-primary">ExpatDE Career</span>{" "}
+                builds your German Lebenslauf &amp; lands tech interviews in
+                Germany.
               </h1>
             </section>
 
-            <p className="text-[16px] font-normal leading-none text-muted-foreground max-w-xl mx-auto lg:mx-0">
-              Stand out from the crowd with our easy-to-use resume builder.
+            <p className="text-[16px] font-normal leading-relaxed text-muted-foreground max-w-xl mx-auto lg:mx-0">
+              German tabular Lebenslauf templates, DIN 5008 Anschreiben cover
+              letters, ATS keyword matching, and Germany relocation interview
+              prep — built for EU Blue Card &amp; Chancenkarte applicants.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
@@ -43,7 +46,9 @@ export const Hero = () => {
                 className="w-full sm:w-auto bg-primary text-primary-foreground hover:bg-primary/90 rounded-md"
                 asChild
               >
-                <a href="/dashboard">Build Your Resume</a>
+                <a href="/onboarding/select-template">
+                  Build Your German Lebenslauf
+                </a>
               </Button>
 
               <Button
@@ -51,7 +56,7 @@ export const Hero = () => {
                 className="w-full sm:w-auto border-primary text-primary hover:bg-primary/10 rounded-md"
                 asChild
               >
-                <a href="/ats-scorer">Test your resume score</a>
+                <a href="/ats-scorer">Check Your ATS Score</a>
               </Button>
             </div>
           </div>

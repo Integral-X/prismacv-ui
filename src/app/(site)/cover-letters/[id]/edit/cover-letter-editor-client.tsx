@@ -3,7 +3,16 @@
 import { useEffect, useRef, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
-import { ArrowLeft, Save, Sparkles, Loader2 } from "lucide-react";
+import {
+  ArrowLeft,
+  Copy,
+  Eye,
+  FilePenLine,
+  Loader2,
+  Printer,
+  Save,
+  Sparkles,
+} from "lucide-react";
 import Link from "next/link";
 import { GrammarCheckInline } from "@/components/common/grammar-check-inline";
 import { Button } from "@/components/ui/button";
@@ -86,13 +95,40 @@ export function CoverLetterEditorClient({
   const [jobTitle, setJobTitle] = useState(initial.jobTitle ?? "");
   const [company, setCompany] = useState(initial.company ?? "");
   const [tone, setTone] = useState(initial.tone);
-  const [template, setTemplate] = useState<CoverLetterTemplateId>(
-    "classic_professional"
-  );
+  const [template, setTemplate] =
+    useState<CoverLetterTemplateId>("german_anschreiben");
   const [jobDescription, setJobDescription] = useState("");
   const [isGenerating, setIsGenerating] = useState(false);
   const [streamOutput, setStreamOutput] = useState(false);
+  const [viewMode, setViewMode] = useState<"edit" | "preview">("edit");
   const streamAbortRef = useRef(false);
+
+  const wordCount = content.trim() ? content.trim().split(/\s+/).length : 0;
+  const todayGerman = new Date().toLocaleDateString("de-DE", {
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+  });
+
+  async function handleCopy() {
+    if (!content.trim()) {
+      toast.error("Nothing to copy yet");
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(content);
+      toast.success("Copied Anschreiben to clipboard");
+    } catch {
+      toast.error("Could not copy to clipboard");
+    }
+  }
+
+  function handlePrint() {
+    setViewMode("preview");
+    setTimeout(() => {
+      window.print();
+    }, 100);
+  }
 
   useEffect(() => {
     return () => {
@@ -169,8 +205,8 @@ export function CoverLetterEditorClient({
   return (
     <div className="min-h-screen bg-surface-primary">
       {/* Header */}
-      <header className="sticky top-0 z-10 border-b border-border-subtle bg-surface-card px-4 py-3">
-        <div className="mx-auto flex max-w-5xl items-center justify-between">
+      <header className="sticky top-0 z-10 border-b border-border-subtle bg-surface-card px-4 py-3 print:hidden">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-3">
             <Link href="/cover-letters">
               <Button
@@ -185,10 +221,28 @@ export function CoverLetterEditorClient({
               value={title}
               onChange={(e) => setTitle(e.target.value)}
               aria-label="Cover letter title"
-              className="h-8 w-64 border-none bg-transparent text-lg font-semibold focus-visible:ring-1"
+              className="h-8 w-56 border-none bg-transparent text-lg font-semibold focus-visible:ring-1 sm:w-64"
             />
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={handleCopy}
+              disabled={!content.trim()}
+            >
+              <Copy className="size-4" />
+              Copy
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={handlePrint}
+              disabled={!content.trim()}
+            >
+              <Printer className="size-4" />
+              Print / PDF
+            </Button>
             <Button
               variant="outline"
               size="sm"
@@ -211,30 +265,94 @@ export function CoverLetterEditorClient({
       </header>
 
       {/* Content */}
-      <div className="mx-auto max-w-5xl px-4 py-6">
-        <div className="grid gap-6 lg:grid-cols-3">
-          {/* Left: editor */}
+      <div className="mx-auto max-w-5xl px-4 py-6 print:max-w-none print:p-0">
+        <div className="grid gap-6 lg:grid-cols-3 print:block">
+          {/* Left: editor & DIN 5008 preview */}
           <div className="space-y-4 lg:col-span-2">
-            <div>
-              <Label htmlFor="content">Cover Letter Content</Label>
-              <Textarea
-                id="content"
-                value={content}
-                onChange={(e) => setContent(e.target.value)}
-                placeholder="Write your cover letter here or use Generate to create one from your CV..."
-                className="mt-1 min-h-[400px] resize-y font-mono text-sm"
-              />
-              <GrammarCheckInline
-                getText={() => content}
-                context="cover_letter"
-                minLen={20}
-                emptyMessage="Write at least a short paragraph before checking grammar."
-              />
+            <div className="flex items-center justify-between print:hidden">
+              <div className="inline-flex rounded-lg border border-border-subtle bg-surface-card p-1">
+                <button
+                  type="button"
+                  onClick={() => setViewMode("edit")}
+                  className={cn(
+                    "inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium transition-colors",
+                    viewMode === "edit"
+                      ? "bg-primary text-content-inverse"
+                      : "text-content-secondary hover:text-content-primary"
+                  )}
+                >
+                  <FilePenLine className="size-3.5" />
+                  Editor
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setViewMode("preview")}
+                  className={cn(
+                    "inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium transition-colors",
+                    viewMode === "preview"
+                      ? "bg-primary text-content-inverse"
+                      : "text-content-secondary hover:text-content-primary"
+                  )}
+                >
+                  <Eye className="size-3.5" />
+                  DIN 5008 A4 Preview
+                </button>
+              </div>
+              <span className="text-xs text-content-tertiary">
+                {wordCount} words
+              </span>
             </div>
+
+            {viewMode === "edit" ? (
+              <div>
+                <Label htmlFor="content" className="sr-only">
+                  Cover Letter Content
+                </Label>
+                <Textarea
+                  id="content"
+                  value={content}
+                  onChange={(e) => setContent(e.target.value)}
+                  placeholder="Write your German Anschreiben or cover letter here, or click Generate to draft one from your CV..."
+                  className="min-h-[440px] resize-y font-mono text-sm leading-relaxed"
+                />
+                <GrammarCheckInline
+                  getText={() => content}
+                  context="cover_letter"
+                  minLen={20}
+                  emptyMessage="Write at least a short paragraph before checking grammar."
+                />
+              </div>
+            ) : (
+              <article className="mx-auto min-h-[260mm] rounded-lg border border-border-subtle bg-white p-10 text-content-primary shadow-sm print:min-h-0 print:rounded-none print:border-none print:p-8 print:shadow-none">
+                <div className="mb-8 flex items-start justify-between border-b border-border-subtle pb-4 text-xs text-content-secondary">
+                  <div>
+                    <p className="font-semibold text-content-primary">
+                      {company || "Recipient Company"}
+                    </p>
+                    <p>Hiring Team / Human Resources</p>
+                  </div>
+                  <p className="font-medium text-content-primary">
+                    {todayGerman}
+                  </p>
+                </div>
+
+                {jobTitle && (
+                  <p className="mb-6 text-sm font-bold text-content-primary">
+                    Application: {jobTitle}
+                    {company ? ` — ${company}` : ""}
+                  </p>
+                )}
+
+                <div className="space-y-4 whitespace-pre-wrap text-sm leading-7 text-content-primary">
+                  {content.trim() ||
+                    "Your DIN 5008 Anschreiben preview will appear here once you write or generate content."}
+                </div>
+              </article>
+            )}
           </div>
 
           {/* Right: settings */}
-          <div className="space-y-4">
+          <div className="space-y-4 print:hidden">
             <div className="rounded-lg border border-border-subtle bg-surface-card p-4">
               <h3 className="mb-3 text-sm font-medium text-content-primary">
                 Details

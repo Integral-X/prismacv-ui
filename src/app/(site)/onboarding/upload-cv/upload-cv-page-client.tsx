@@ -112,9 +112,9 @@ export function UploadCVPageClient() {
           </div>
 
           <p className="text-center text-sm text-content-muted mt-8 px-4 max-w-xl mx-auto">
-            Files are sent securely to PrismaCV for parsing (max 5 MB). PDF and
-            DOCX are supported, and imported sections are always editable in the
-            CV editor.
+            Files are sent securely to ExpatDE Career for parsing (max 5 MB).
+            PDF and DOCX are supported, and imported sections are always
+            editable in the CV editor.
           </p>
         </div>
       </main>

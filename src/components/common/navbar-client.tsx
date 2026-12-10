@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { Menu } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -17,8 +16,10 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
+import { EXPATDE_SITE_URL } from "@/shared/config/brand";
 
 import { Button } from "../ui/button";
+import { BrandLogo } from "./brand-logo";
 import { UserAccountMenu } from "./user-account-menu";
 
 interface RouteProps {
@@ -50,6 +51,10 @@ const landingRouteList: RouteProps[] = [
     href: "#faq",
     label: "FAQ",
   },
+  {
+    href: EXPATDE_SITE_URL,
+    label: "Visa Guides",
+  },
 ];
 
 const publicRouteList: RouteProps[] = [
@@ -64,6 +69,10 @@ const publicRouteList: RouteProps[] = [
   {
     href: "/#faq",
     label: "FAQ",
+  },
+  {
+    href: EXPATDE_SITE_URL,
+    label: "Visa Guides",
   },
 ];
 
@@ -120,17 +129,11 @@ export function NavbarClient({ currentUser }: NavbarClientProps) {
             <a
               rel="noreferrer noopener"
               href="/"
-              aria-label="Go to PrismaCV home page"
-              title="PrismaCV home"
+              aria-label="Go to ExpatDE Career home page"
+              title="ExpatDE Career home"
               className="flex cursor-pointer items-center gap-2 text-xl font-bold"
             >
-              <Image
-                src="/logo.svg"
-                alt="PrismaCV Logo"
-                width={32}
-                height={32}
-                className="w-auto h-auto"
-              />
+              <BrandLogo />
             </a>
           </NavigationMenuItem>
 
@@ -155,7 +158,7 @@ export function NavbarClient({ currentUser }: NavbarClientProps) {
               <SheetContent side={"left"}>
                 <SheetHeader>
                   <SheetTitle className="font-bold text-xl">
-                    PrismaCV
+                    ExpatDE Career
                   </SheetTitle>
                 </SheetHeader>
                 <nav className="flex flex-col justify-center items-center gap-2 mt-4">

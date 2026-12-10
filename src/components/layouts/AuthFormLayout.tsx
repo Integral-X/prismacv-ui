@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import Image from "next/image";
+import { BrandLogo } from "@/components/common/brand-logo";
 import { WavyPattern } from "@/components/common/WavyPattern";
 
 interface AuthFormLayoutProps {
@@ -23,13 +23,7 @@ export const AuthFormLayout = ({ children }: AuthFormLayoutProps) => {
             href="/"
             className="flex items-center transition-opacity hover:opacity-90"
           >
-            <Image
-              src="/logo.svg"
-              alt="PrismaCV"
-              width={120}
-              height={32}
-              className="h-8 w-auto"
-            />
+            <BrandLogo />
           </Link>
         </div>
       </header>

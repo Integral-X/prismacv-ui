@@ -4,8 +4,9 @@ import { LegalDocumentPage } from "@/modules/legal/components/legal-document-pag
 import { getLegalDocument } from "@/modules/legal/data/legal-content";
 
 export const metadata: Metadata = {
-  title: "Cookie Preferences | PrismaCV",
-  description: "Learn which cookies PrismaCV uses and how to manage them.",
+  title: "Cookie Preferences | ExpatDE Career",
+  description:
+    "Learn which cookies ExpatDE Career uses and how to manage them.",
 };
 
 export default async function CookiePreferencesPage() {

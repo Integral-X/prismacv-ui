@@ -6,8 +6,9 @@ import { HttpError } from "@/shared/http/http-error";
 import { TemplatesGalleryClient } from "../templates/templates-gallery-client";
 
 export const metadata: Metadata = {
-  title: "Resume Templates | PrismaCV",
-  description: "Browse modern and professional resume templates from PrismaCV.",
+  title: "German Lebenslauf & CV Templates | ExpatDE Career",
+  description:
+    "Browse German Lebenslauf and ATS-ready CV templates from ExpatDE Career.",
 };
 
 export const dynamic = "force-dynamic";

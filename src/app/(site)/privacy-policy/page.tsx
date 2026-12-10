@@ -4,9 +4,9 @@ import { LegalDocumentPage } from "@/modules/legal/components/legal-document-pag
 import { getLegalDocument } from "@/modules/legal/data/legal-content";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | PrismaCV",
+  title: "Privacy Policy | ExpatDE Career",
   description:
-    "Read PrismaCV privacy practices and how we handle your personal data.",
+    "Read ExpatDE Career privacy practices and how we handle your personal data.",
 };
 
 export default async function PrivacyPolicyPage() {

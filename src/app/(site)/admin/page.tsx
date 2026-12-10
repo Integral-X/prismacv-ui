@@ -17,7 +17,7 @@ import { Button } from "@/components/ui/button";
 import { AdminRefreshFlagsButton } from "./admin-refresh-flags-button";
 
 export const metadata = {
-  title: "Admin | PrismaCV",
+  title: "Admin | ExpatDE Career",
   robots: "noindex, nofollow",
 };
 

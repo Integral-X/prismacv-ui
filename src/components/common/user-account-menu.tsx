@@ -41,7 +41,7 @@ export function UserAccountMenu({
   avatarClassName,
 }: UserAccountMenuProps) {
   const initials = getUserInitials(user);
-  const displayName = user.name?.trim() || "PrismaCV user";
+  const displayName = user.name?.trim() || "ExpatDE Career user";
 
   return (
     <Popover>

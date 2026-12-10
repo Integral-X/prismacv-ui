@@ -2,6 +2,7 @@ import type { Cv } from "@/modules/cv/data/mappers";
 import { ClassicTemplate } from "./classic-template";
 import { TwoColumnDisplay } from "./two-column-display";
 import { CreativeTemplate } from "./creative-template";
+import { LebenslaufTemplate } from "./lebenslauf-template";
 
 type TemplateLayout = "single" | "two-column";
 type TemplateCategory = "professional" | "modern" | "creative";
@@ -103,6 +104,10 @@ export function TemplateRenderer({
   templateId?: string | null;
 }) {
   const config = resolveTemplate(templateId);
+
+  if (templateId === "lebenslauf") {
+    return <LebenslaufTemplate cv={cv} accentColor={config.accentColor} />;
+  }
 
   if (config.category === "creative") {
     return <CreativeTemplate cv={cv} accentColor={config.accentColor} />;

@@ -16,30 +16,32 @@ interface PricingTier {
 const pricingTiers: PricingTier[] = [
   {
     name: "Free",
-    description: "Great for creating your first CV and exploring core tools.",
+    description:
+      "Start your German job search with our tabular Lebenslauf and core tools.",
     monthlyPrice: 0,
     yearlyPrice: 0,
     features: [
-      "All resume templates",
-      "Basic resume sections",
-      "PrismaCV branding",
-      "Maximum 15 section items",
-      "Access to all design tools",
+      "German Lebenslauf & all 10 CV templates",
+      "A4 PDF export & shareable recruiter link",
+      "Job application tracker (Saved → Offer)",
+      "Germany Tech & Relocation interview bank",
+      "Starter AI ATS & grammar checks",
     ],
     buttonText: "Start Free",
   },
   {
     name: "Pro",
-    description: "Best for active job seekers who need advanced AI assistance.",
-    monthlyPrice: 25,
-    yearlyPrice: 19,
+    description:
+      "Built for active EU Blue Card & Chancenkarte candidates applying every week.",
+    monthlyPrice: 19,
+    yearlyPrice: 14,
     features: [
-      "150 resumes and cover letters",
-      "All resume templates",
-      "Real-time content suggestions",
-      "ATS check (Applicant Tracking System)",
-      "Pro resume sections",
-      "Unlimited section items",
+      "Unlimited German Lebenslauf & tailored CVs",
+      "AI DIN 5008 Anschreiben generator & PDF export",
+      "Unlimited ATS job-description scoring & rewrites",
+      "AI bullet impact & German-market style feedback",
+      "Role-based skill gap roadmap & learning tracker",
+      "Priority PDF rendering with zero watermarks",
     ],
     buttonText: "Upgrade to Pro",
     featured: true,
@@ -47,16 +49,16 @@ const pricingTiers: PricingTier[] = [
   {
     name: "Team",
     description:
-      "Built for teams and power users who collaborate across multiple resumes.",
-    monthlyPrice: 30,
-    yearlyPrice: 23,
+      "For career coaches, relocation agencies, and bootcamps supporting multiple candidates.",
+    monthlyPrice: 39,
+    yearlyPrice: 29,
     features: [
-      "150 resumes and cover letters",
-      "All resume templates",
-      "Real-time content suggestions",
-      "ATS check",
-      "Pro resume sections",
-      "Unlimited section items",
+      "Everything in Pro with highest AI monthly quotas",
+      "Manage up to 150 candidate CVs & Anschreiben",
+      "Batch ATS scoring across German tech job boards",
+      "Shared recruiter-ready CV links & review workflow",
+      "Dedicated onboarding & priority email support",
+      "Early access to new ExpatDE Germany career tools",
     ],
     buttonText: "Upgrade to Team",
   },
@@ -104,12 +106,12 @@ export const Pricing = () => {
         {/* Header */}
         <div className="text-center mb-12 max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold mb-4">
-            Invest in Your Future, One Resume at a Time
+            Transparent EUR Pricing for Your Move to Germany
           </h2>
           <p className="text-lg text-muted-foreground mb-8">
-            Simple tools. Fair prices. PrismaCV helps you create polished
-            resumes, standout applications, cover letters, and personal websites
-            with ease.
+            Start free with our German Lebenslauf builder, or unlock full AI
+            Anschreiben generation and unlimited ATS matching with ExpatDE
+            Career Pro.
           </p>
 
           {/* Toggle Switch */}
@@ -189,7 +191,7 @@ export const Pricing = () => {
                   <span
                     className={`text-5xl font-bold ${tier.featured ? "text-content-inverse" : "text-content-primary"}`}
                   >
-                    ${isYearly ? tier.yearlyPrice : tier.monthlyPrice}
+                    €{isYearly ? tier.yearlyPrice : tier.monthlyPrice}
                   </span>
                   <span
                     className={`text-lg ${tier.featured ? "text-content-inverse/70" : "text-muted-foreground"}`}

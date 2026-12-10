@@ -23,7 +23,7 @@ export function PublicCvClient({ cv }: PublicCvClientProps) {
             </h1>
           </div>
           <Button variant="outline" size="sm" asChild>
-            <Link href="/">Back to PrismaCV</Link>
+            <Link href="/">Back to ExpatDE Career</Link>
           </Button>
         </div>
       </header>

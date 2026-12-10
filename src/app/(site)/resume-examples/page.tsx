@@ -43,7 +43,7 @@ const RESUME_EXAMPLES: ResumeExample[] = [
 ];
 
 export const metadata: Metadata = {
-  title: "Resume Examples | PrismaCV",
+  title: "Resume Examples | ExpatDE Career",
   description:
     "See curated resume examples and use them as inspiration for your own CV.",
 };

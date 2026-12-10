@@ -1,25 +1,47 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import { BrandLogo } from "@/components/common/brand-logo";
+import { EXPATDE_SITE_URL } from "@/shared/config/brand";
 
 const footerSections = [
   {
-    title: "Get Started",
+    title: "Career Tools",
     links: [
-      { label: "Create Resume", href: "/login", highlighted: true },
+      {
+        label: "German Lebenslauf Builder",
+        href: "/onboarding/select-template",
+        highlighted: true,
+      },
+      { label: "DIN 5008 Anschreiben", href: "/cover-letters" },
+      { label: "ATS Match Scorer", href: "/ats-scorer" },
+      { label: "Germany Interview Prep", href: "/interview" },
       { label: "Pricing", href: "/pricing" },
-      { label: "Resume Templates", href: "/resume-templates" },
-      { label: "Resume Examples", href: "/resume-examples" },
     ],
   },
   {
-    title: "Tools",
+    title: "Germany Relocation",
     links: [
-      { label: "Templates", href: "/templates" },
-      { label: "ATS Scorer", href: "/ats-scorer" },
-      { label: "Cover Letters", href: "/cover-letters" },
-      { label: "Dashboard", href: "/dashboard" },
+      {
+        label: "EU Blue Card Calculator",
+        href: `${EXPATDE_SITE_URL}/tools/eu-blue-card-calculator`,
+        external: true,
+      },
+      {
+        label: "Chancenkarte Calculator",
+        href: `${EXPATDE_SITE_URL}/tools/chancenkarte-points-calculator`,
+        external: true,
+      },
+      {
+        label: "Blocked Account Compare",
+        href: `${EXPATDE_SITE_URL}/compare/best-blocked-account-germany`,
+        external: true,
+      },
+      {
+        label: "Visa Route Finder",
+        href: `${EXPATDE_SITE_URL}/route`,
+        external: true,
+      },
     ],
   },
   {
@@ -40,18 +62,12 @@ export const Footer = () => {
       <div className="container mx-auto px-4">
         <div className="mb-12 grid grid-cols-1 gap-8 border-b border-border-subtle pb-8 sm:grid-cols-2 lg:grid-cols-4">
           <div>
-            <Link href="/" className="inline-block mb-4">
-              <Image
-                src="/logo.svg"
-                alt="PrismaCV Logo"
-                width={150}
-                height={40}
-                className="h-10 w-auto"
-              />
+            <Link href="/" className="mb-4 inline-block">
+              <BrandLogo />
             </Link>
             <p className="max-w-xs text-sm text-content-secondary">
-              Build resumes, optimize for ATS, and manage your job search in one
-              workflow.
+              Build German-standard Lebenslauf CVs, DIN 5008 Anschreiben, and
+              manage your German tech job search in one workspace.
             </p>
           </div>
 
@@ -61,14 +77,27 @@ export const Footer = () => {
               <ul className="space-y-3">
                 {section.links.map((link) => (
                   <li key={link.label}>
-                    <Link
-                      href={link.href}
-                      className={`text-muted-foreground transition-colors hover:text-primary ${
-                        link.highlighted ? "text-primary" : ""
-                      }`}
-                    >
-                      {link.label}
-                    </Link>
+                    {"external" in link && link.external ? (
+                      <a
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-muted-foreground transition-colors hover:text-primary"
+                      >
+                        {link.label}
+                      </a>
+                    ) : (
+                      <Link
+                        href={link.href}
+                        className={`text-muted-foreground transition-colors hover:text-primary ${
+                          "highlighted" in link && link.highlighted
+                            ? "text-primary"
+                            : ""
+                        }`}
+                      >
+                        {link.label}
+                      </Link>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -79,7 +108,7 @@ export const Footer = () => {
         <div className="flex flex-col items-center justify-between gap-4 text-sm text-muted-foreground md:flex-row">
           <div className="flex items-center gap-2">
             <span className="text-lg">©</span>
-            <span>{currentYear} PrismaCV. All rights reserved.</span>
+            <span>{currentYear} ExpatDE Career. All rights reserved.</span>
           </div>
           <div className="flex gap-6 text-xs sm:text-sm">
             <Link

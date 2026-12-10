@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { LucideIcon } from "lucide-react";
@@ -8,6 +7,7 @@ import { Sparkles } from "lucide-react";
 
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
+import { BrandLogo } from "@/components/common/brand-logo";
 import { cn } from "@/lib/utils";
 
 import {
@@ -75,13 +75,7 @@ export function DashboardSidebar({
           className="transition-opacity hover:opacity-90"
           aria-label="Go to dashboard"
         >
-          <Image
-            src="/logo.svg"
-            alt="PrismaCV"
-            width={120}
-            height={32}
-            className="h-8 w-auto"
-          />
+          <BrandLogo />
         </Link>
       </div>
 

@@ -16,20 +16,22 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PrismaCV - Build Your Professional Resume",
+  metadataBase: new URL("https://app.expatde.com"),
+  title: "ExpatDE Career — German Lebenslauf, Anschreiben & ATS Builder",
   description:
-    "Create professional resumes with AI-powered insights, track job applications, and identify skill gaps. Stand out at leading companies with PrismaCV.",
+    "Build ATS-ready German Lebenslauf CVs, DIN 5008 Anschreiben cover letters, track job applications, and prepare for Germany tech interviews with ExpatDE Career.",
   keywords: [
-    "resume builder",
-    "CV builder",
-    "job application tracker",
-    "ATS resume",
-    "professional resume",
-    "career development",
+    "German Lebenslauf builder",
+    "DIN 5008 Anschreiben",
+    "Germany tech jobs CV",
+    "EU Blue Card resume",
+    "Chancenkarte CV builder",
+    "ATS resume Germany",
+    "ExpatDE Career",
   ],
-  authors: [{ name: "Integral-X Team" }],
-  creator: "Integral-X",
-  publisher: "Integral-X",
+  authors: [{ name: "ExpatDE" }],
+  creator: "ExpatDE",
+  publisher: "ExpatDE",
   robots: "index, follow",
   icons: {
     icon: [
@@ -67,27 +69,27 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://prismacv.com",
-    siteName: "PrismaCV",
-    title: "PrismaCV - Build Your Professional Resume",
+    url: "https://app.expatde.com",
+    siteName: "ExpatDE Career",
+    title: "ExpatDE Career — German Lebenslauf, Anschreiben & ATS Builder",
     description:
-      "Create professional resumes with AI-powered insights, track job applications, and identify skill gaps.",
+      "Build ATS-ready German Lebenslauf CVs, DIN 5008 Anschreiben cover letters, and prepare for Germany tech interviews.",
     images: [
       {
         url: "/images/landing-page/hero_1.svg",
         width: 852,
         height: 608,
-        alt: "PrismaCV Resume Builder",
+        alt: "ExpatDE Career — German Lebenslauf & Anschreiben Builder",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "PrismaCV - Build Your Professional Resume",
+    title: "ExpatDE Career — German Lebenslauf, Anschreiben & ATS Builder",
     description:
-      "Create professional resumes with AI-powered insights, track job applications, and identify skill gaps.",
+      "Build ATS-ready German Lebenslauf CVs, DIN 5008 Anschreiben cover letters, and prepare for Germany tech interviews.",
     images: ["/images/landing-page/hero_1.svg"],
-    creator: "@integral-x",
+    creator: "@expatde",
   },
 };
 

@@ -54,6 +54,24 @@ export function InterviewPageClient({
   const [practiceMode, setPracticeMode] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
 
+  const germanyTrackRole = roles.find(
+    (role) => role === "Germany Tech & Relocation"
+  );
+  const isGermanyTrackActive =
+    Boolean(germanyTrackRole) && roleFilter === germanyTrackRole;
+
+  function toggleGermanyTrack() {
+    if (!germanyTrackRole) return;
+    if (isGermanyTrackActive) {
+      handleRoleChange("all");
+    } else {
+      setCategoryFilter("all");
+      setDifficultyFilter("all");
+      setRoleFilter(germanyTrackRole);
+      applyFilters(germanyTrackRole, "all", "all");
+    }
+  }
+
   function applyFilters(role: string, category: string, difficulty: string) {
     let filtered = questions;
     if (role !== "all") filtered = filtered.filter((q) => q.role === role);
@@ -116,6 +134,30 @@ export function InterviewPageClient({
           </Button>
         </div>
       </div>
+
+      {/* Germany Quick Track Banner */}
+      {germanyTrackRole && (
+        <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-primary/25 bg-primary/5 px-4 py-3">
+          <div>
+            <p className="text-sm font-semibold text-content-primary">
+              Germany Tech &amp; Relocation Track
+            </p>
+            <p className="text-xs text-content-secondary">
+              Gehaltsvorstellung (EU Blue Card), Kündigungsfrist, Probearbeit,
+              ANABIN/ZAB &amp; German engineering feedback
+            </p>
+          </div>
+          <Button
+            size="sm"
+            variant={isGermanyTrackActive ? "default" : "outline"}
+            onClick={toggleGermanyTrack}
+          >
+            {isGermanyTrackActive
+              ? "Showing Germany Track (Clear)"
+              : "Filter Germany Track"}
+          </Button>
+        </div>
+      )}
 
       {/* Filters */}
       <div className="flex flex-wrap gap-3 mb-6">

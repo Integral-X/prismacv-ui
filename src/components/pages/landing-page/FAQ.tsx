@@ -11,39 +11,41 @@ interface FAQItem {
 
 const faqData: FAQItem[] = [
   {
-    question: "What is the definition of a resume?",
+    question: "How is a German Lebenslauf different from a US resume?",
     answer:
-      "A resume is a formal document that provides an overview of your professional qualifications, including your work experience, education, skills, and achievements. It's typically used when applying for jobs to showcase your background to potential employers.",
+      "German employers expect a clean, reverse-chronological tabular Lebenslauf with MM/YYYY dates on the left, concise factual impact points, language proficiency (CEFR levels), and an optional date/signature line. ExpatDE Career includes a dedicated German Lebenslauf template designed for both German Mittelstand and international tech teams.",
   },
   {
-    question: "How do I choose the right resume template?",
+    question: "What is a DIN 5008 Anschreiben and do I still need one?",
     answer:
-      "Choose a resume template based on your industry, experience level, and the job you're applying for. Creative fields may allow for more design flexibility, while corporate positions typically require traditional formats. Consider templates that highlight your strengths and are ATS-friendly.",
+      "An Anschreiben is a structured German cover letter following DIN 5008 conventions — clear subject line, concise motivation, earliest start date (Eintrittstermin), and annual gross salary expectation (Gehaltsvorstellung). While some startups make it optional, German enterprises and Mittelstand recruiters still weigh it heavily.",
   },
   {
-    question: "What does an ATS-friendly resume mean?",
+    question: "What does an ATS-friendly German CV mean?",
     answer:
-      "An ATS-friendly resume is designed to be easily read by Applicant Tracking Systems - software that many companies use to screen resumes. This means using standard formatting, avoiding complex graphics, using common section headings, and including relevant keywords from the job description.",
+      "Applicant Tracking Systems (like Personio, Workday, and Greenhouse used by German tech companies) parse plain text and standard headings. Our templates avoid broken multi-layer graphics and let you score your CV directly against any German or English job description.",
   },
   {
-    question: "What resume file format can I download in?",
+    question: "What file format can I export my Lebenslauf and Anschreiben in?",
     answer:
-      "You can download your resume in multiple formats including PDF, Word (DOCX), and plain text. PDF is the most recommended format as it preserves your formatting across all devices and is universally accepted by employers.",
+      "You can export print-ready A4 PDFs directly from ExpatDE Career, share a clean public link with recruiters, or print/save your DIN 5008 Anschreiben as an A4 PDF with one click.",
   },
   {
-    question: "Is it worth paying for a resume builder?",
+    question:
+      "How does ExpatDE Career connect with EU Blue Card & Chancenkarte?",
     answer:
-      "A paid resume builder can be worth it if you want access to premium templates, advanced features like ATS optimization, cover letter builders, and expert guidance. It saves time and helps ensure your resume follows best practices, potentially increasing your chances of landing interviews.",
+      "ExpatDE Career is part of the ExpatDE relocation ecosystem. Alongside your CV, Anschreiben, and Germany Tech & Relocation interview prep, you have direct access to our free EU Blue Card salary calculator, Chancenkarte points calculator, and blocked account comparison on expatde.com.",
   },
   {
-    question: "Should I make a different resume for every job application?",
+    question: "Should I tailor my Lebenslauf for every German job application?",
     answer:
-      "Yes, you should customize your resume for each job application. Tailor your experience, skills, and keywords to match the specific job description. This shows employers you're genuinely interested in the position and helps your resume pass through ATS systems.",
+      "Yes. German recruiters screen closely for role-specific tech stack keywords, seniority alignment, and visa clarity. Use our ATS Scorer and Job Tracker to tailor each version and track applications from Saved to Offer.",
   },
   {
-    question: "What makes Prisma CV the best resume builder?",
+    question:
+      "What makes ExpatDE Career different from generic resume builders?",
     answer:
-      "Prisma CV offers AI-powered resume optimization, ATS scoring, a wide variety of professional templates, grammar checking, and personalized content suggestions. Our platform is designed to help you create a standout resume that gets past applicant tracking systems and impresses hiring managers.",
+      "Instead of generic US templates, ExpatDE Career is purpose-built for international professionals targeting Germany — combining tabular Lebenslauf PDFs, DIN 5008 Anschreiben generation, ATS scoring, and Germany-specific HR & relocation interview questions in one workspace.",
   },
 ];
 
@@ -149,7 +151,7 @@ export const FAQ = () => {
                 className="bg-primary hover:bg-primary/90 text-content-inverse px-8 py-3 rounded-md"
                 asChild
               >
-                <a href="mailto:support@prismacv.com">Ask Anything</a>
+                <a href="mailto:hello@expatde.com">Ask Anything</a>
               </Button>
             </div>
           </div>

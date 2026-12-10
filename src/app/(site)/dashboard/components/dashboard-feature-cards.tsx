@@ -1,13 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Compass, Target } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import type { CvListItem } from "@/modules/cv/data/mappers";
 import type { Job, JobStatus } from "@/modules/jobs/data/mappers";
+import {
+  EXPATDE_RELOCATION_TOOLS,
+  EXPATDE_SITE_URL,
+} from "@/shared/config/brand";
 
 import { DashboardSurfaceCard } from "./dashboard-surface-card";
 
@@ -76,37 +80,46 @@ export function DashboardFeatureCards({
 }: DashboardFeatureCardsProps) {
   const recentJobs = jobs.slice(0, 2);
   const recentCvs = cvs.slice(0, 2);
+  const latestCv = cvs[0];
+  const latestJob = jobs[0];
 
   return (
     <div className="grid grid-cols-1 gap-4 xl:grid-cols-2">
       <DashboardSurfaceCard className="p-6">
-        <h3 className="text-lg font-semibold text-content-primary">
-          Resume Score
-        </h3>
-        <div className="mt-6 flex flex-col gap-6 sm:flex-row sm:items-center">
-          <div
-            className="relative mx-auto flex size-28 shrink-0 items-center justify-center rounded-full border-10 border-primary/20 sm:mx-0"
-            role="img"
-            aria-label="Resume score 74 percent"
-          >
-            <span className="text-2xl font-bold text-content-primary">74%</span>
-            <span className="absolute -bottom-6 text-xs text-content-muted">
-              Score
-            </span>
+        <div className="flex items-center justify-between gap-2">
+          <h3 className="text-lg font-semibold text-content-primary">
+            ATS Match Scorer
+          </h3>
+          <SectionLink href="/ats-scorer" label="Open scorer" />
+        </div>
+        <div className="mt-5 flex flex-col gap-5 sm:flex-row sm:items-center">
+          <div className="mx-auto flex size-24 shrink-0 items-center justify-center rounded-full border-4 border-primary/20 bg-primary/5 text-primary sm:mx-0">
+            <Target className="size-9" aria-hidden />
           </div>
-          <div className="min-w-0 flex-1 space-y-4">
+          <div className="min-w-0 flex-1 space-y-3">
             <div>
               <p className="text-xs font-semibold tracking-wide text-content-muted uppercase">
-                Targeted role
+                {latestCv ? "Active CV ready to scan" : "German ATS readiness"}
               </p>
-              <p className="mt-1 font-semibold text-content-primary">
-                Principal TPM Manager
+              <p className="mt-1 truncate font-semibold text-content-primary">
+                {latestCv
+                  ? latestCv.title
+                  : "Create your German Lebenslauf first"}
               </p>
-              <p className="text-sm text-content-secondary">at Microsoft</p>
+              <p className="text-sm text-content-secondary">
+                {latestJob
+                  ? `Compare against ${latestJob.title} at ${latestJob.company}`
+                  : "Paste any German or English job description to spot missing keywords."}
+              </p>
             </div>
-            <Button asChild>
-              <Link href="/ats-scorer">Scan Resume</Link>
-            </Button>
+            <div className="flex flex-wrap gap-2">
+              <Button asChild size="sm">
+                <Link href="/ats-scorer">Score Against Job</Link>
+              </Button>
+              <Button asChild size="sm" variant="outline">
+                <Link href="/cover-letters">Draft DIN 5008 Anschreiben</Link>
+              </Button>
+            </div>
           </div>
         </div>
       </DashboardSurfaceCard>
@@ -194,26 +207,44 @@ export function DashboardFeatureCards({
 
       <DashboardSurfaceCard className="p-6">
         <div className="flex items-center justify-between gap-2">
-          <h3 className="text-lg font-semibold text-content-primary">
-            Skill Gap Analysis
-          </h3>
-          <SectionLink href="/skills" label="Analyze another role" />
+          <div className="flex items-center gap-2">
+            <Compass className="size-4 text-primary" aria-hidden />
+            <h3 className="text-lg font-semibold text-content-primary">
+              Germany Visa &amp; Relocation
+            </h3>
+          </div>
+          <a
+            href={EXPATDE_SITE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+          >
+            expatde.com
+            <ArrowUpRight className="size-4" aria-hidden />
+          </a>
         </div>
-        <ul className="mt-6 space-y-5">
-          {["System Design", "TypeScript", "Leadership"].map((skill) => (
-            <li key={skill}>
-              <div className="mb-2 flex items-center justify-between text-sm">
-                <span className="font-medium text-content-primary">
-                  {skill}
-                </span>
-                <span className="text-content-muted">65%</span>
-              </div>
-              <div className="h-2 rounded-full bg-surface-elevated">
-                <div
-                  className="h-2 rounded-full bg-primary"
-                  style={{ width: "65%" }}
+        <ul className="mt-4 divide-y divide-border-subtle">
+          {EXPATDE_RELOCATION_TOOLS.map((tool) => (
+            <li key={tool.title} className="py-2.5 first:pt-0 last:pb-0">
+              <a
+                href={tool.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center justify-between gap-3 rounded-md py-0.5 transition-colors"
+              >
+                <div className="min-w-0">
+                  <p className="truncate text-sm font-medium text-content-primary group-hover:text-primary">
+                    {tool.title}
+                  </p>
+                  <p className="truncate text-xs text-content-secondary">
+                    {tool.description}
+                  </p>
+                </div>
+                <ArrowUpRight
+                  className="size-4 shrink-0 text-content-muted group-hover:text-primary"
+                  aria-hidden
                 />
-              </div>
+              </a>
             </li>
           ))}
         </ul>
