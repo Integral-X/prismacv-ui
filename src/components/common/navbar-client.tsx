@@ -1,14 +1,9 @@
 "use client";
 
-import { Menu } from "lucide-react";
+import { ArrowUpRight, Menu } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
-import {
-  NavigationMenu,
-  NavigationMenuItem,
-  NavigationMenuList,
-} from "@/components/ui/navigation-menu";
 import {
   Sheet,
   SheetContent,
@@ -16,6 +11,7 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
+import { cn } from "@/lib/utils";
 import { EXPATDE_SITE_URL } from "@/shared/config/brand";
 
 import { Button } from "../ui/button";
@@ -25,6 +21,7 @@ import { UserAccountMenu } from "./user-account-menu";
 interface RouteProps {
   href: string;
   label: string;
+  external?: boolean;
 }
 
 export interface NavbarUser {
@@ -39,68 +36,26 @@ interface NavbarClientProps {
 }
 
 const landingRouteList: RouteProps[] = [
-  {
-    href: "#templates",
-    label: "Templates",
-  },
-  {
-    href: "#pricing",
-    label: "Pricing",
-  },
-  {
-    href: "#faq",
-    label: "FAQ",
-  },
-  {
-    href: EXPATDE_SITE_URL,
-    label: "Visa Guides",
-  },
+  { href: "#templates", label: "Templates" },
+  { href: "#pricing", label: "Pricing" },
+  { href: "#faq", label: "FAQ" },
+  { href: `${EXPATDE_SITE_URL}/tools`, label: "Visa Tools", external: true },
 ];
 
 const publicRouteList: RouteProps[] = [
-  {
-    href: "/templates",
-    label: "Templates",
-  },
-  {
-    href: "/pricing",
-    label: "Pricing",
-  },
-  {
-    href: "/#faq",
-    label: "FAQ",
-  },
-  {
-    href: EXPATDE_SITE_URL,
-    label: "Visa Guides",
-  },
+  { href: "/templates", label: "Templates" },
+  { href: "/pricing", label: "Pricing" },
+  { href: "/#faq", label: "FAQ" },
+  { href: `${EXPATDE_SITE_URL}/tools`, label: "Visa Tools", external: true },
 ];
 
 const authenticatedRouteList: RouteProps[] = [
-  {
-    href: "/dashboard",
-    label: "Dashboard",
-  },
-  {
-    href: "/jobs",
-    label: "Jobs",
-  },
-  {
-    href: "/cover-letters",
-    label: "Cover Letters",
-  },
-  {
-    href: "/skills",
-    label: "Skills",
-  },
-  {
-    href: "/interview",
-    label: "Interview",
-  },
-  {
-    href: "/ats-scorer",
-    label: "ATS scorer",
-  },
+  { href: "/dashboard", label: "Dashboard" },
+  { href: "/jobs", label: "Jobs" },
+  { href: "/cover-letters", label: "Anschreiben" },
+  { href: "/skills", label: "Skills" },
+  { href: "/interview", label: "Interview" },
+  { href: "/ats-scorer", label: "ATS Scorer" },
 ];
 
 export function NavbarClient({ currentUser }: NavbarClientProps) {
@@ -121,23 +76,96 @@ export function NavbarClient({ currentUser }: NavbarClientProps) {
         ]
       : guestRouteList;
 
-  return (
-    <header className="sticky top-0 z-40 w-full bg-surface-card shadow-(--shadow-sm)">
-      <NavigationMenu className="mx-auto">
-        <NavigationMenuList className="container h-14 w-screen flex justify-between ">
-          <NavigationMenuItem className="font-bold flex">
-            <a
-              rel="noreferrer noopener"
-              href="/"
-              aria-label="Go to ExpatDE Career home page"
-              title="ExpatDE Career home"
-              className="flex cursor-pointer items-center gap-2 text-xl font-bold"
-            >
-              <BrandLogo />
-            </a>
-          </NavigationMenuItem>
+  const isActive = (href: string) =>
+    !href.startsWith("http") &&
+    !href.startsWith("#") &&
+    (pathname === href || (href !== "/" && pathname.startsWith(`${href}/`)));
 
-          {/* mobile */}
+  return (
+    <>
+      {/* Tier 1: ExpatDE dark-ink trust strip */}
+      <div className="hidden bg-content-primary text-content-inverse md:block">
+        <div className="mx-auto flex h-9 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
+          <span className="text-[0.78rem] text-content-inverse/75">
+            German Lebenslauf, DIN 5008 Anschreiben &amp; ATS Career Suite by
+            ExpatDE.
+          </span>
+          <div className="meta-tech flex items-center gap-5 text-[0.68rem] tracking-[0.07em] text-content-inverse/65">
+            <span>DIN 5008</span>
+            <span>EU Blue Card &amp; Chancenkarte</span>
+            <a
+              href={EXPATDE_SITE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-content-inverse/85 underline decoration-content-inverse/30 underline-offset-2 transition-colors hover:text-content-inverse"
+            >
+              expatde.com
+              <ArrowUpRight className="size-3" aria-hidden />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Tier 2: Sticky 64px ExpatDE masthead */}
+      <header className="sticky top-0 z-40 w-full border-b border-border bg-background/95 backdrop-blur-md">
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
+          <a
+            rel="noreferrer noopener"
+            href="/"
+            aria-label="Go to ExpatDE Career home page"
+            title="ExpatDE Career home"
+            className="shrink-0"
+          >
+            <BrandLogo />
+          </a>
+
+          {/* Desktop navigation */}
+          <nav
+            className="hidden items-center gap-5 md:flex lg:gap-7"
+            aria-label="Primary"
+          >
+            {routeList.map((route: RouteProps) =>
+              route.external ? (
+                <a
+                  key={route.label}
+                  href={route.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 border-b-2 border-transparent pb-0.5 text-[0.78rem] font-semibold uppercase tracking-[0.04em] text-primary transition-colors hover:border-primary"
+                >
+                  {route.label}
+                  <ArrowUpRight className="size-3.5" aria-hidden />
+                </a>
+              ) : (
+                <a
+                  key={route.label}
+                  href={route.href}
+                  className={cn(
+                    "whitespace-nowrap border-b-2 pb-0.5 text-[0.78rem] font-semibold uppercase tracking-[0.04em] transition-colors",
+                    isActive(route.href)
+                      ? "border-primary text-content-primary"
+                      : "border-transparent text-content-tertiary hover:text-content-primary"
+                  )}
+                >
+                  {route.label}
+                </a>
+              )
+            )}
+          </nav>
+
+          {/* Desktop actions */}
+          <div className="hidden items-center gap-3 md:flex">
+            {showAccountMenu && currentUser ? (
+              <UserAccountMenu user={currentUser} />
+            ) : null}
+            {showGetStarted ? (
+              <Button variant="default" size="sm" asChild>
+                <a href="/onboarding">Get Started</a>
+              </Button>
+            ) : null}
+          </div>
+
+          {/* Mobile controls */}
           <span className="flex items-center gap-2 md:hidden">
             {showAccountMenu && currentUser ? (
               <UserAccountMenu user={currentUser} />
@@ -148,24 +176,34 @@ export function NavbarClient({ currentUser }: NavbarClientProps) {
               </Button>
             ) : null}
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
-              <SheetTrigger className="px-2" aria-label="Open navigation menu">
-                <Menu
-                  className="flex h-5 w-5"
-                  onClick={() => setIsOpen(true)}
-                />
+              <SheetTrigger
+                className="rounded-md p-2 text-content-tertiary hover:bg-surface-elevated hover:text-content-primary"
+                aria-label="Open navigation menu"
+              >
+                <Menu className="size-5" onClick={() => setIsOpen(true)} />
               </SheetTrigger>
 
-              <SheetContent side={"left"}>
+              <SheetContent side="left">
                 <SheetHeader>
-                  <SheetTitle className="font-bold text-xl">
-                    ExpatDE Career
+                  <SheetTitle>
+                    <BrandLogo />
                   </SheetTitle>
                 </SheetHeader>
-                <nav className="flex flex-col justify-center items-center gap-2 mt-4">
-                  {routeList.map(({ href, label }: RouteProps) => (
-                    <Button key={label} variant="ghost" asChild>
+                <nav className="mt-6 flex flex-col gap-2">
+                  {routeList.map(({ href, label, external }: RouteProps) => (
+                    <Button
+                      key={label}
+                      variant="ghost"
+                      className="justify-start text-sm font-semibold uppercase tracking-[0.04em]"
+                      asChild
+                    >
                       <a
-                        rel="noreferrer noopener"
+                        rel={
+                          external
+                            ? "noopener noreferrer"
+                            : "noreferrer noopener"
+                        }
+                        target={external ? "_blank" : undefined}
                         href={href}
                         onClick={() => setIsOpen(false)}
                       >
@@ -177,35 +215,8 @@ export function NavbarClient({ currentUser }: NavbarClientProps) {
               </SheetContent>
             </Sheet>
           </span>
-
-          {/* desktop */}
-          <nav className="hidden md:flex gap-2">
-            {routeList.map((route: RouteProps) => (
-              <Button
-                key={route.label}
-                variant="ghost"
-                className="cursor-pointer text-sm"
-                asChild
-              >
-                <a rel="noreferrer noopener" href={route.href}>
-                  {route.label}
-                </a>
-              </Button>
-            ))}
-          </nav>
-
-          <div className="hidden md:flex items-center gap-2">
-            {showAccountMenu && currentUser ? (
-              <UserAccountMenu user={currentUser} />
-            ) : null}
-            {showGetStarted ? (
-              <Button variant="default" asChild>
-                <a href="/onboarding">Get Started</a>
-              </Button>
-            ) : null}
-          </div>
-        </NavigationMenuList>
-      </NavigationMenu>
-    </header>
+        </div>
+      </header>
+    </>
   );
 }
