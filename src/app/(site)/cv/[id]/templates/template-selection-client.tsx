@@ -10,6 +10,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import type { Cv, CvTemplate } from "@/modules/cv/data/mappers";
 import { updateCvAction } from "@/modules/cv/data/actions";
+import { TemplateLivePreview } from "@/modules/cv/components/templates/template-live-preview";
 
 type CategoryFilter = "all" | "professional" | "modern" | "creative";
 
@@ -25,6 +26,13 @@ export function TemplateSelectionClient({
   const router = useRouter();
   const [isPending, startTransition] = useTransition();
   const [activeFilter, setActiveFilter] = useState<CategoryFilter>("all");
+
+  const hasUserContent = Boolean(
+    cv.personalInfo?.fullName ||
+    cv.experiences.length > 0 ||
+    cv.education.length > 0 ||
+    cv.skills.length > 0
+  );
 
   const filtered =
     activeFilter === "all"
@@ -46,15 +54,15 @@ export function TemplateSelectionClient({
   }
 
   const filters: { label: string; value: CategoryFilter }[] = [
-    { label: "All", value: "all" },
+    { label: "All 12", value: "all" },
     { label: "Professional", value: "professional" },
     { label: "Modern", value: "modern" },
-    { label: "Creative", value: "creative" },
+    { label: "Editorial & Studio", value: "creative" },
   ];
 
   return (
-    <div className="min-h-screen bg-surface-primary">
-      <div className="mx-auto max-w-5xl px-4 py-8">
+    <div className="min-h-screen bg-surface-page">
+      <div className="mx-auto max-w-6xl px-4 py-8">
         {/* Header */}
         <div className="mb-6 flex items-center gap-4">
           <Link href={`/cv/${cv.id}/edit`}>
@@ -63,13 +71,20 @@ export function TemplateSelectionClient({
               Back to Editor
             </Button>
           </Link>
-          <h1 className="text-xl font-semibold text-content-primary">
-            Choose a Template
-          </h1>
+          <div>
+            <h1 className="text-xl font-semibold text-content-primary">
+              Switch Template
+            </h1>
+            <p className="text-xs text-content-secondary">
+              {hasUserContent
+                ? "Previewing your live CV content across all 12 A4 layouts"
+                : "Previewing sample layouts — your CV sections stay intact when switching"}
+            </p>
+          </div>
         </div>
 
         {/* Filter tabs */}
-        <div className="mb-6 flex gap-2">
+        <div className="mb-6 flex flex-wrap gap-2">
           {filters.map((f) => (
             <Button
               key={f.value}
@@ -83,7 +98,7 @@ export function TemplateSelectionClient({
         </div>
 
         {/* Template grid */}
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((template) => {
             const isSelected = cv.templateId === template.id;
 
@@ -103,30 +118,30 @@ export function TemplateSelectionClient({
                   }
                 }}
                 className={cn(
-                  "cursor-pointer rounded-lg border-2 p-2 transition-all hover:shadow-md",
+                  "relative cursor-pointer overflow-hidden rounded-lg border-2 bg-surface-card transition-all hover:shadow-lg",
                   isPending && "pointer-events-none opacity-60",
                   isSelected
-                    ? "border-brand-primary shadow-md"
-                    : "border-subtle hover:border-content-secondary"
+                    ? "border-primary shadow-md"
+                    : "border-border-subtle hover:border-border-strong"
                 )}
               >
-                {/* Thumbnail placeholder */}
-                <div className="relative flex aspect-[210/297] items-center justify-center rounded bg-border">
-                  <span className="text-sm font-medium text-content-muted">
-                    {template.name}
-                  </span>
-                  {isSelected && (
-                    <div className="absolute right-2 top-2 flex h-6 w-6 items-center justify-center rounded-full bg-brand-primary text-white">
-                      <Check className="h-3.5 w-3.5" />
-                    </div>
-                  )}
+                <div className="border-b border-border-subtle bg-surface-elevated p-4">
+                  <TemplateLivePreview
+                    templateId={template.id}
+                    cv={hasUserContent ? cv : undefined}
+                  />
                 </div>
-                <div className="mt-2 flex items-center justify-between">
-                  <span className="text-sm font-medium text-content-primary">
+                {isSelected && (
+                  <div className="absolute top-3 right-3 flex size-7 items-center justify-center rounded-full bg-primary text-content-inverse shadow-md">
+                    <Check className="size-4" />
+                  </div>
+                )}
+                <div className="flex items-center justify-between px-4 py-3">
+                  <span className="text-sm font-semibold text-content-primary">
                     {template.name}
                   </span>
-                  <Badge variant="outline" className="text-xs">
-                    {template.layout}
+                  <Badge variant="outline" className="text-xs capitalize">
+                    {template.layout === "single" ? "1-Col" : "2-Col"}
                   </Badge>
                 </div>
               </div>

@@ -4,6 +4,8 @@ import { TwoColumnDisplay } from "./two-column-display";
 import { CreativeTemplate } from "./creative-template";
 import { LebenslaufTemplate } from "./lebenslauf-template";
 import { EditorialTemplate } from "./editorial-template";
+import { SidebarTemplate } from "./sidebar-template";
+import { ExecutiveTemplate } from "./executive-template";
 
 type TemplateLayout = "single" | "two-column";
 type TemplateCategory = "professional" | "modern" | "creative";
@@ -19,109 +21,109 @@ const TEMPLATE_MAP: Record<string, TemplateConfig> = {
   lebenslauf: {
     layout: "single",
     category: "professional",
-    accentColor: "var(--color-content-primary)",
+    accentColor: "var(--resume-navy)",
   },
   "berlin-tech": {
     layout: "single",
     category: "modern",
-    accentColor: "var(--color-primary)",
+    accentColor: "var(--resume-orange)",
   },
   "frankfurt-executive": {
     layout: "single",
     category: "professional",
-    accentColor: "var(--color-content-primary)",
+    accentColor: "var(--resume-ink)",
   },
   "munich-mittelstand": {
     layout: "two-column",
     category: "professional",
-    accentColor: "var(--color-feedback-info)",
+    accentColor: "var(--resume-slate)",
   },
   "hamburg-minimal": {
     layout: "single",
     category: "modern",
-    accentColor: "var(--color-content-secondary)",
+    accentColor: "var(--resume-ink)",
   },
   "blue-card-compact": {
     layout: "two-column",
     category: "modern",
-    accentColor: "var(--color-primary)",
+    accentColor: "var(--resume-orange)",
   },
   "heidelberg-academic": {
     layout: "single",
     category: "professional",
-    accentColor: "var(--color-content-primary)",
+    accentColor: "var(--resume-slate)",
   },
   "cologne-studio": {
     layout: "two-column",
     category: "creative",
-    accentColor: "var(--color-primary)",
+    accentColor: "var(--resume-orange)",
   },
   "stuttgart-precision": {
     layout: "single",
     category: "professional",
-    accentColor: "var(--color-feedback-info)",
+    accentColor: "var(--resume-navy)",
   },
   "zurich-classic": {
     layout: "single",
     category: "professional",
-    accentColor: "var(--color-content-primary)",
+    accentColor: "var(--resume-ink)",
   },
   "amsterdam-product": {
     layout: "two-column",
     category: "modern",
-    accentColor: "var(--color-feedback-info)",
+    accentColor: "var(--resume-blue)",
   },
   "vienna-editorial": {
     layout: "single",
     category: "creative",
-    accentColor: "var(--color-primary)",
+    accentColor: "var(--resume-orange)",
   },
 
   // Backward-compatible legacy template aliases
   classic: {
     layout: "single",
     category: "professional",
-    accentColor: "var(--color-content-primary)",
+    accentColor: "var(--resume-ink)",
   },
   horizon: {
     layout: "two-column",
     category: "professional",
-    accentColor: "var(--color-primary)",
+    accentColor: "var(--resume-orange)",
   },
   prism: {
     layout: "two-column",
     category: "modern",
-    accentColor: "var(--color-feedback-info)",
+    accentColor: "var(--resume-slate)",
   },
   executive: {
     layout: "single",
     category: "professional",
-    accentColor: "var(--color-content-secondary)",
+    accentColor: "var(--resume-ink)",
   },
   nova: {
     layout: "single",
     category: "modern",
-    accentColor: "var(--color-feedback-success)",
+    accentColor: "var(--resume-navy)",
   },
   mosaic: {
     layout: "two-column",
     category: "creative",
-    accentColor: "var(--color-feedback-error)",
+    accentColor: "var(--resume-orange)",
   },
   pinnacle: {
     layout: "two-column",
     category: "professional",
-    accentColor: "var(--color-primary)",
+    accentColor: "var(--resume-slate)",
   },
   slate: {
     layout: "single",
     category: "modern",
-    accentColor: "var(--color-content-tertiary)",
+    accentColor: "var(--resume-ink)",
   },
   vivid: {
     layout: "single",
     category: "creative",
-    accentColor: "var(--color-feedback-warning)",
+    accentColor: "var(--resume-orange)",
   },
 };
 
@@ -139,21 +141,40 @@ export function resolveTemplate(templateId: string | null | undefined) {
 }
 
 /**
- * Whether the resolved template has an inline-editable counterpart. Only the
- * two-column template is ported so far; classic/creative still use the rail
- * forms. Drives both the fallback editor and the edit-mode renderer.
+ * Whether the resolved template has an inline-editable counterpart.
+ * Only legacy generic two-column templates use `TwoColumnEditable`; our
+ * bespoke multi-surface layouts (`munich-mittelstand`, `blue-card-compact`,
+ * `amsterdam-product`, `cologne-studio`) render their exact display layout
+ * alongside the structured section forms so WYSIWYG parity is 100%.
  */
+const BESPOKE_TEMPLATES = new Set([
+  "lebenslauf",
+  "berlin-tech",
+  "frankfurt-executive",
+  "munich-mittelstand",
+  "hamburg-minimal",
+  "blue-card-compact",
+  "heidelberg-academic",
+  "cologne-studio",
+  "stuttgart-precision",
+  "zurich-classic",
+  "amsterdam-product",
+  "vienna-editorial",
+]);
+
 export function templateSupportsInlineEditing(
   templateId: string | null | undefined
 ): boolean {
+  if (templateId && BESPOKE_TEMPLATES.has(templateId)) {
+    return false;
+  }
   const config = resolveTemplate(templateId);
   return config.category !== "creative" && config.layout === "two-column";
 }
 
 /**
- * Display renderer — pure and server-safe. Used by the preview, print, and
- * public CV paths so they never ship the editor's client JS. Edit-mode
- * rendering goes through `EditableTemplateRenderer`.
+ * Display renderer — pure and server-safe. Used by template galleries,
+ * editor live preview, print, and public CV paths.
  */
 export function TemplateRenderer({
   cv,
@@ -164,42 +185,99 @@ export function TemplateRenderer({
 }) {
   const config = resolveTemplate(templateId);
 
-  if (templateId === "lebenslauf" || templateId === "stuttgart-precision") {
-    return <LebenslaufTemplate cv={cv} accentColor={config.accentColor} />;
-  }
-
-  if (templateId === "berlin-tech") {
-    return (
-      <EditorialTemplate
-        cv={cv}
-        accentColor={config.accentColor}
-        variant="tech"
-      />
-    );
-  }
-
-  if (
-    templateId === "frankfurt-executive" ||
-    templateId === "heidelberg-academic" ||
-    templateId === "zurich-classic"
-  ) {
-    return (
-      <EditorialTemplate
-        cv={cv}
-        accentColor={config.accentColor}
-        variant="executive"
-      />
-    );
-  }
-
-  if (templateId === "vienna-editorial") {
-    return (
-      <EditorialTemplate
-        cv={cv}
-        accentColor={config.accentColor}
-        variant="editorial"
-      />
-    );
+  switch (templateId) {
+    case "lebenslauf":
+      return (
+        <LebenslaufTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="din"
+        />
+      );
+    case "stuttgart-precision":
+      return (
+        <LebenslaufTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="stuttgart"
+        />
+      );
+    case "munich-mittelstand":
+      return (
+        <SidebarTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="dark-left"
+        />
+      );
+    case "blue-card-compact":
+      return (
+        <SidebarTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="masthead-right"
+        />
+      );
+    case "amsterdam-product":
+      return (
+        <SidebarTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="tinted-left"
+        />
+      );
+    case "berlin-tech":
+      return (
+        <EditorialTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="tech"
+        />
+      );
+    case "hamburg-minimal":
+      return (
+        <EditorialTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="swiss"
+        />
+      );
+    case "vienna-editorial":
+      return (
+        <EditorialTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="editorial"
+        />
+      );
+    case "frankfurt-executive":
+      return (
+        <ExecutiveTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="frankfurt"
+        />
+      );
+    case "heidelberg-academic":
+      return (
+        <ExecutiveTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="academic"
+        />
+      );
+    case "zurich-classic":
+      return (
+        <ExecutiveTemplate
+          cv={cv}
+          accentColor={config.accentColor}
+          variant="dach"
+        />
+      );
+    case "cologne-studio":
+      return <CreativeTemplate cv={cv} accentColor={config.accentColor} />;
+    default:
+      break;
   }
 
   if (config.category === "creative") {

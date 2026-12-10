@@ -1,17 +1,40 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
-import { cn } from "@/lib/utils";
+import { Camera, Eye, Loader2 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Loader2 } from "lucide-react";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
 import type { CvTemplate } from "@/modules/cv/data/mappers";
 import { createCvAction } from "@/modules/cv/data/actions";
+import { getSampleCvForTemplate } from "@/modules/cv/data/template-sample-cvs";
+import { TemplateRenderer } from "@/modules/cv/components/templates";
+import { TemplateLivePreview } from "@/modules/cv/components/templates/template-live-preview";
 
 type CategoryFilter = "all" | "professional" | "modern" | "creative";
+
+const TEMPLATE_SUBTITLES: Record<string, string> = {
+  lebenslauf: "Tabular MM/YYYY rail, Bewerbungsfoto & signature footer",
+  "berlin-tech": "Skills-first stack matrix built for Berlin tech ATS",
+  "frankfurt-executive": "Double-ruled serif layout for VP, Finance & Board",
+  "munich-mittelstand": "Dark-slate technical sidebar with circular portrait",
+  "hamburg-minimal": "Asymmetric Swiss grid with generous whitespace",
+  "blue-card-compact": "High-density 1-page format with dark masthead",
+  "heidelberg-academic": "Publications & degrees prioritized for research",
+  "cologne-studio": "Signal-orange masthead banner & case-study cards",
+  "stuttgart-precision": "Warm header band & solid DIN navy section bars",
+  "zurich-classic": "Centered portrait & timeless DACH corporate hierarchy",
+  "amsterdam-product": "Tinted capability sidebar & impact-first main column",
+  "vienna-editorial": "ExpatDE publication rule & numbered serif sections",
+};
 
 interface TemplatesGalleryClientProps {
   templates: CvTemplate[];
@@ -24,6 +47,9 @@ export function TemplatesGalleryClient({
   const [pendingTemplateId, setPendingTemplateId] = useState<string | null>(
     null
   );
+  const [previewTemplate, setPreviewTemplate] = useState<CvTemplate | null>(
+    null
+  );
   const router = useRouter();
 
   const filtered =
@@ -32,10 +58,10 @@ export function TemplatesGalleryClient({
       : templates.filter((t) => t.category === activeFilter);
 
   const filters: { label: string; value: CategoryFilter }[] = [
-    { label: "All Templates", value: "all" },
-    { label: "Professional", value: "professional" },
-    { label: "Modern", value: "modern" },
-    { label: "Creative", value: "creative" },
+    { label: "All 12 Templates", value: "all" },
+    { label: "Professional & DIN", value: "professional" },
+    { label: "Modern & Tech", value: "modern" },
+    { label: "Editorial & Studio", value: "creative" },
   ];
 
   const toTemplateSelection = (templateId: string): string =>
@@ -50,7 +76,7 @@ export function TemplatesGalleryClient({
     setPendingTemplateId(template.id);
 
     const result = await createCvAction({
-      title: `${template.name} Resume`,
+      title: `${template.name} CV`,
       templateId: template.id,
     });
 
@@ -72,21 +98,23 @@ export function TemplatesGalleryClient({
   }
 
   return (
-    <div className="min-h-screen bg-surface-primary">
-      <div className="mx-auto max-w-6xl px-4 py-8">
+    <div className="min-h-screen bg-surface-page">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="mb-8 text-center">
-          <h1 className="text-3xl font-bold text-content-primary">
-            Resume Templates
+        <div className="mx-auto mb-10 max-w-2xl text-center">
+          <p className="eyebrow mb-2 text-primary">A4 Print-Proportioned</p>
+          <h1 className="text-3xl font-semibold tracking-tight text-content-primary sm:text-4xl">
+            German Lebenslauf &amp; European CV Templates
           </h1>
-          <p className="mt-2 text-content-secondary">
-            Choose from professionally designed templates to make your resume
-            stand out
+          <p className="mt-3 text-base text-content-secondary">
+            12 distinct A4 layouts rendered directly from the live print engine
+            — including German tabular Lebenslauf formats with Bewerbungsfoto
+            support and single-column ATS layouts.
           </p>
         </div>
 
         {/* Filter tabs */}
-        <div className="mb-8 flex justify-center gap-2">
+        <div className="mb-10 flex flex-wrap justify-center gap-2">
           {filters.map((f) => (
             <Button
               key={f.value}
@@ -101,72 +129,93 @@ export function TemplatesGalleryClient({
         </div>
 
         {/* Template grid */}
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((template) => (
             <div
               key={template.id}
-              role="button"
-              tabIndex={0}
               aria-label={`${template.name} template`}
-              onKeyDown={(event) => {
-                if (event.key === "Enter" || event.key === " ") {
-                  event.preventDefault();
-                  void handleUseTemplate(template);
-                }
-              }}
-              className="group overflow-hidden rounded-lg border border-border-subtle bg-surface-card transition-all hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+              className="group flex flex-col overflow-hidden rounded-lg border border-border-subtle bg-surface-card transition-all duration-200 hover:-translate-y-0.5 hover:border-border-strong hover:shadow-xl"
             >
-              {/* Thumbnail */}
-              <div className="relative aspect-[3/4] overflow-hidden bg-surface-elevated">
-                <Image
-                  src={template.thumbnail}
-                  alt={`${template.name} template preview`}
-                  fill
-                  className="object-cover transition-transform group-hover:scale-105"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                />
+              {/* Framed A4 Live Sheet */}
+              <div
+                role="button"
+                tabIndex={0}
+                onClick={() => setPreviewTemplate(template)}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    setPreviewTemplate(template);
+                  }
+                }}
+                aria-label={`Preview ${template.name} at full size`}
+                className="relative cursor-pointer border-b border-border-subtle bg-surface-elevated p-4 sm:p-5"
+              >
+                <div className="transition-transform duration-300 group-hover:scale-[1.015]">
+                  <TemplateLivePreview templateId={template.id} />
+                </div>
+                <div className="pointer-events-none absolute inset-x-0 bottom-3 flex justify-center opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-surface-dark/90 px-3 py-1.5 text-xs font-semibold text-text-on-dark shadow-md">
+                    <Eye className="size-3.5" />
+                    Inspect Full A4 Sheet
+                  </span>
+                </div>
               </div>
 
-              {/* Info */}
-              <div className="p-4">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-medium text-content-primary">
-                    {template.name}
-                  </h3>
-                  <Badge variant="secondary" className="text-xs capitalize">
-                    {template.category}
-                  </Badge>
-                </div>
-                <div className="mt-2 flex gap-2">
-                  <span
-                    className={cn(
-                      "rounded-full px-2 py-0.5 text-xs",
-                      "bg-surface-primary text-content-secondary"
-                    )}
-                  >
-                    {template.layout === "single"
-                      ? "Single Column"
-                      : "Two Columns"}
-                  </span>
-                  {template.hasHeadshot && (
-                    <span className="rounded-full bg-surface-primary px-2 py-0.5 text-xs text-content-secondary">
-                      Headshot
+              {/* Card footer */}
+              <div className="flex flex-1 flex-col justify-between p-5">
+                <div>
+                  <div className="flex items-start justify-between gap-2">
+                    <h3 className="text-base font-semibold text-content-primary">
+                      {template.name}
+                    </h3>
+                    <Badge
+                      variant="secondary"
+                      className="text-[11px] capitalize"
+                    >
+                      {template.category}
+                    </Badge>
+                  </div>
+                  <p className="mt-1 text-xs leading-relaxed text-content-secondary">
+                    {TEMPLATE_SUBTITLES[template.id] ??
+                      "Clean A4 layout for German & EU applications"}
+                  </p>
+                  <div className="mt-3 flex flex-wrap gap-1.5">
+                    <span className="rounded bg-surface-page px-2 py-0.5 text-[11px] font-medium text-content-secondary">
+                      {template.layout === "single"
+                        ? "Single Column"
+                        : "Two Columns"}
                     </span>
-                  )}
+                    {template.hasHeadshot && (
+                      <span className="inline-flex items-center gap-1 rounded bg-surface-page px-2 py-0.5 text-[11px] font-medium text-content-secondary">
+                        <Camera className="size-3 text-primary" />
+                        Bewerbungsfoto
+                      </span>
+                    )}
+                  </div>
                 </div>
-                <Button
-                  size="sm"
-                  className="mt-4 w-full"
-                  onClick={() => {
-                    void handleUseTemplate(template);
-                  }}
-                  disabled={pendingTemplateId !== null}
-                >
-                  {pendingTemplateId === template.id ? (
-                    <Loader2 className="size-4 animate-spin" />
-                  ) : null}
-                  Use this template
-                </Button>
+
+                <div className="mt-4 grid grid-cols-[auto_1fr] gap-2">
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    onClick={() => setPreviewTemplate(template)}
+                  >
+                    <Eye className="size-3.5" />
+                    Preview
+                  </Button>
+                  <Button
+                    size="sm"
+                    onClick={() => {
+                      void handleUseTemplate(template);
+                    }}
+                    disabled={pendingTemplateId !== null}
+                  >
+                    {pendingTemplateId === template.id ? (
+                      <Loader2 className="size-4 animate-spin" />
+                    ) : null}
+                    Use Template
+                  </Button>
+                </div>
               </div>
             </div>
           ))}
@@ -178,6 +227,50 @@ export function TemplatesGalleryClient({
           </div>
         )}
       </div>
+
+      {/* Full-size A4 Lightbox Modal */}
+      <Dialog
+        open={previewTemplate !== null}
+        onOpenChange={(open) => {
+          if (!open) setPreviewTemplate(null);
+        }}
+      >
+        <DialogContent className="max-h-[92vh] max-w-[880px] overflow-y-auto bg-surface-elevated p-4 sm:p-6">
+          {previewTemplate && (
+            <>
+              <DialogHeader className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <DialogTitle className="text-xl text-content-primary">
+                    {previewTemplate.name}
+                  </DialogTitle>
+                  <DialogDescription className="text-xs text-content-secondary">
+                    {TEMPLATE_SUBTITLES[previewTemplate.id]}
+                  </DialogDescription>
+                </div>
+                <Button
+                  size="sm"
+                  className="sm:mr-6"
+                  onClick={() => {
+                    void handleUseTemplate(previewTemplate);
+                  }}
+                  disabled={pendingTemplateId !== null}
+                >
+                  {pendingTemplateId === previewTemplate.id ? (
+                    <Loader2 className="size-4 animate-spin" />
+                  ) : null}
+                  Use This Template
+                </Button>
+              </DialogHeader>
+              <div className="mt-2 overflow-x-auto pb-2">
+                <TemplateRenderer
+                  cv={getSampleCvForTemplate(previewTemplate.id)}
+                  templateId={previewTemplate.id}
+                />
+              </div>
+            </>
+          )}
+        </DialogContent>
+      </Dialog>
     </div>
   );
 }

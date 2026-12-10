@@ -450,3 +450,51 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* ── A4 Resume Sheet Scope (always print-light paper & ink, even in dark UI mode) ── */
+:root,
+.dark {
+  --resume-navy: #0f2942;
+  --resume-slate: #1e3a5f;
+  --resume-ink: #14120f;
+  --resume-orange: #be3a0e;
+  --resume-blue: #1e40af;
+}
+
+.resume-paper {
+  color-scheme: light;
+  background-color: #ffffff;
+  color: #14120f;
+  font-variant-numeric: tabular-nums;
+  --color-surface-page: #f4f1eb;
+  --color-surface-card: #ffffff;
+  --color-surface-elevated: #eae6dd;
+  --color-surface-dark: #14120f;
+  --color-text-on-dark: #f3efe7;
+  --color-content-primary: #14120f;
+  --color-content-secondary: #374151;
+  --color-content-tertiary: #64748b;
+  --color-content-muted: #64748b;
+  --color-content-inverse: #ffffff;
+  --color-border-subtle: #e2e8f0;
+  --color-border-DEFAULT: #cbd5e1;
+  --color-border-strong: #94a3b8;
+}
+
+.resume-paper:not(.resume-serif) h1,
+.resume-paper:not(.resume-serif) h2 {
+  font-family:
+    var(--font-schibsted-grotesk),
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.resume-paper.resume-serif {
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+}
+
+.resume-paper.resume-serif h1,
+.resume-paper.resume-serif h2 {
+  font-family: var(--font-fraunces), Georgia, "Times New Roman", serif;
+}

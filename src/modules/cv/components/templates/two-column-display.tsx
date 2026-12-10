@@ -28,7 +28,7 @@ export function TwoColumnDisplay({ cv, accentColor }: TemplateProps) {
   } = cv;
 
   return (
-    <div className="mx-auto min-h-[297mm] w-[210mm] bg-white p-10 text-content-primary shadow-lg">
+    <div className="resume-paper mx-auto min-h-[297mm] w-[210mm] p-10 shadow-lg">
       {personalInfo && (
         <ResumeHeader info={personalInfo} accentColor={accentColor} />
       )}
