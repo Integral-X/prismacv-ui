@@ -11,34 +11,34 @@
 
 :root {
   /* ========================================================================
-     COLORS
+     Color tokens
      ======================================================================== */
-  --color-primary: #069ea8;
-  --color-primary-hover: #058a93;
+  --color-primary: #be3a0e;
+  --color-primary-hover: #982d08;
   --color-primary-foreground: #ffffff;
-  --color-surface-page: #f3f4f6;
+  --color-surface-page: #fcfbf9;
   --color-surface-card: #ffffff;
-  --color-surface-elevated: #ffffff;
-  --color-content-primary: #000000;
-  --color-content-secondary: #374151;
-  --color-content-tertiary: #9ca3af;
-  --color-content-muted: #6b7280;
+  --color-surface-elevated: #f4f1eb;
+  --color-content-primary: #14120f;
+  --color-content-secondary: #4b463e;
+  --color-content-tertiary: #6e675c;
+  --color-content-muted: #6e675c;
   --color-content-inverse: #ffffff;
-  --color-border-subtle: #e5e7eb;
-  --color-border: #d1d5db;
-  --color-border-strong: #9ca3af;
-  --color-border-interactive: #069ea8;
-  --color-interactive-link: #069ea8;
-  --color-interactive-link-hover: #058a93;
-  --color-feedback-error: #ef4444;
-  --color-feedback-success: #10b981;
-  --color-feedback-warning: #f59e0b;
-  --color-feedback-info: #3b82f6;
-  --color-checkbox-border: #d1d5db;
-  --color-checkbox-checked: #069ea8;
+  --color-border-subtle: #e3dfd7;
+  --color-border: #e3dfd7;
+  --color-border-strong: #b8b1a5;
+  --color-border-interactive: #be3a0e;
+  --color-interactive-link: #be3a0e;
+  --color-interactive-link-hover: #982d08;
+  --color-feedback-error: #b3261e;
+  --color-feedback-success: #1f7a4c;
+  --color-feedback-warning: #b4690e;
+  --color-feedback-info: #2b5b84;
+  --color-checkbox-border: #b8b1a5;
+  --color-checkbox-checked: #be3a0e;
 
   /* ========================================================================
-     SPACING
+     Spacing tokens
      ======================================================================== */
   --spacing-0: 0;
   --spacing-1: 4px;
@@ -101,11 +101,13 @@
      TYPOGRAPHY
      ======================================================================== */
   --font-fontFamily-sans:
-    var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
-    "Segoe UI", Roboto, sans-serif;
+    var(--font-schibsted-grotesk), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  --font-fontFamily-display:
+    var(--font-fraunces), "Iowan Old Style", Georgia, serif;
   --font-fontFamily-mono:
-    var(--font-geist-mono), ui-monospace, "Cascadia Code", "Source Code Pro",
-    Menlo, Consolas, monospace;
+    var(--font-jetbrains-mono), ui-monospace, "SFMono-Regular", Menlo, Consolas,
+    monospace;
   --font-fontSize-xs: 12px;
   --font-fontSize-xs-line-height: 16px;
   --font-fontSize-sm: 14px;

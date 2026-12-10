@@ -15,42 +15,44 @@
 // ============================================================================
 
 const primitiveColors = {
-  // Cyan/Teal - Primary brand color
-  cyan: {
-    400: "#069EA8", // Primary (matches --primary CSS var)
-    500: "#058A93", // Primary hover/darker
+  // ExpatDE Signal Orange — Primary brand accent ("The Record" design system)
+  accent: {
+    400: "#BE3A0E", // Action / primary fill (matches ExpatDE --color-action)
+    500: "#982D08", // Action hover (matches ExpatDE --color-action-hover)
+    highlight: "#D9491A", // Focus rings & highlight rules
+    soft: "#FBEFE9", // Soft orange wash
   },
 
-  // Grays - Neutral palette
-  gray: {
-    50: "#F9FAFB",
-    100: "#F3F4F6", // Background
-    200: "#E5E7EB", // Border light
-    300: "#D1D5DB", // Border default
-    400: "#9CA3AF", // Text tertiary
-    500: "#6B7280", // Text muted
-    600: "#374151", // Text secondary
-    900: "#000000", // Text primary
+  // Warm Paper & Ink — ExpatDE neutral palette
+  paper: {
+    50: "#FCFBF9", // Main paper canvas (ExpatDE --color-paper)
+    100: "#F4F1EB", // Paper deep / muted surface (ExpatDE --color-surface)
+    200: "#E3DFD7", // Subtle hairline border (ExpatDE --color-border)
+    300: "#D6D0C5", // Default border
+    400: "#B8B1A5", // Strong border (ExpatDE --color-border-strong)
+    500: "#6E675C", // Light/muted ink (ExpatDE --color-text-light, 5.0:1 on paper)
+    600: "#4B463E", // Soft ink (ExpatDE --color-ink-soft)
+    900: "#14120F", // Deep ink (ExpatDE --color-ink)
   },
 
-  // White
+  // True White (cards lift cleanly off warm #FCFBF9 paper)
   white: "#FFFFFF",
 
   // Feedback colors
   red: {
-    500: "#EF4444", // Error/destructive
+    500: "#B3261E", // ExpatDE --color-danger
   },
 
   green: {
-    500: "#10B981", // Success
+    500: "#1F7A4C", // Muted editorial success
   },
 
   yellow: {
-    500: "#F59E0B", // Warning
+    500: "#B4690E", // Warm amber warning
   },
 
   blue: {
-    500: "#3B82F6", // Info
+    500: "#2B5B84", // Editorial slate-blue info
   },
 } as const;
 
@@ -61,39 +63,39 @@ const primitiveColors = {
 export const colors = {
   // Brand/Primary colors
   primary: {
-    DEFAULT: primitiveColors.cyan[400],
-    hover: primitiveColors.cyan[500],
+    DEFAULT: primitiveColors.accent[400],
+    hover: primitiveColors.accent[500],
     foreground: primitiveColors.white, // Text on primary bg
   },
 
   // Surface/Background colors
   surface: {
-    page: primitiveColors.gray[100], // Main page background
-    card: primitiveColors.white, // Card backgrounds
-    elevated: primitiveColors.white, // Elevated surfaces (modals, popovers)
+    page: primitiveColors.paper[50], // Warm paper canvas (#FCFBF9)
+    card: primitiveColors.white, // True white card surface
+    elevated: primitiveColors.paper[100], // Warm paper-deep surface (#F4F1EB)
   },
 
   // Content/Text colors
   content: {
-    primary: primitiveColors.gray[900], // Main text
-    secondary: primitiveColors.gray[600], // Secondary text
-    tertiary: primitiveColors.gray[400], // Tertiary text
-    muted: primitiveColors.gray[500], // Muted/disabled text
-    inverse: primitiveColors.white, // Text on dark backgrounds
+    primary: primitiveColors.paper[900], // Deep ink (#14120F)
+    secondary: primitiveColors.paper[600], // Soft ink (#4B463E)
+    tertiary: primitiveColors.paper[500], // Light ink (#6E675C)
+    muted: primitiveColors.paper[500], // Muted ink (#6E675C)
+    inverse: primitiveColors.white, // Text on dark/accent backgrounds
   },
 
   // Border colors
   border: {
-    subtle: primitiveColors.gray[200], // Light borders
-    DEFAULT: primitiveColors.gray[300], // Default borders
-    strong: primitiveColors.gray[400], // Strong/emphasis borders
-    interactive: primitiveColors.cyan[400], // Interactive element borders
+    subtle: primitiveColors.paper[200], // Hairline warm border (#E3DFD7)
+    DEFAULT: primitiveColors.paper[200], // Default warm border (#E3DFD7)
+    strong: primitiveColors.paper[400], // Strong warm border (#B8B1A5)
+    interactive: primitiveColors.accent[400], // Signal orange interactive border
   },
 
   // Interactive elements
   interactive: {
-    link: primitiveColors.cyan[400],
-    "link-hover": primitiveColors.cyan[500],
+    link: primitiveColors.accent[400],
+    "link-hover": primitiveColors.accent[500],
   },
 
   // Feedback colors
@@ -106,8 +108,8 @@ export const colors = {
 
   // Component-specific (for backward compatibility with your existing setup)
   checkbox: {
-    border: primitiveColors.gray[300],
-    checked: primitiveColors.cyan[400],
+    border: primitiveColors.paper[400],
+    checked: primitiveColors.accent[400],
   },
 } as const;
 
@@ -184,10 +186,11 @@ export const shadows = {
 // ============================================================================
 
 export const typography = {
-  // Font families
+  // Font families (synced with ExpatDE "The Record")
   fontFamily: {
-    sans: 'var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
-    mono: 'var(--font-geist-mono), ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace',
+    sans: 'var(--font-schibsted-grotesk), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+    display: 'var(--font-fraunces), "Iowan Old Style", Georgia, serif',
+    mono: 'var(--font-jetbrains-mono), ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace',
   },
 
   // Font sizes with corresponding line heights
